@@ -1,15 +1,27 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#F2CFCA" />
   <title>이음 · 전통시장 지도</title>
+  <meta name="description" content="전국 전통시장을 지도에서 찾고, 내 성향에 맞는 가게를 추천받아 보세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ieum-market.onrender.com/">
+  <meta property="og:title" content="이음 · 전통시장 지도">
+  <meta property="og:description" content="전국 전통시장을 지도에서 찾고, 내 성향에 맞는 가게를 추천받아 보세요.">
+  <meta property="og:image" content="https://ieum-market.onrender.com/assets/og-image.png?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css?v=20261127v13" />
 </head>
+
 <body>
   <div class="app" id="app">
     <div class="app-bg" aria-hidden="true"></div>
@@ -22,7 +34,7 @@
         <div class="login-lang-row" id="loginLangRow"></div>
         <img src="assets/awning.png" alt="이음" class="login-awning" />
         <h1 class="login-title" id="i18nLoginTitle">이음 (IEUM)</h1>
-        <p class="login-sub" id="i18nLoginSub">사람과 전통시장을 이음하다<br/>이용자 또는 상인 역할을 선택해 주세요.</p>
+        <p class="login-sub" id="i18nLoginSub">사람과 전통시장을 이음하다<br />이용자 또는 상인 역할을 선택해 주세요.</p>
 
         <!-- 1. 역할 선택 탭 (이용자 vs 상인) -->
         <div class="role-tabs" role="tablist">
@@ -68,17 +80,25 @@
           <div class="social-btn-group">
             <button type="button" class="social-btn kakao-btn" id="btnKakaoLogin" data-oauth-provider="kakao">
               <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#191919" d="M12 4C6.925 4 2.81 7.193 2.81 11.132c0 2.55 1.716 4.788 4.302 6.046-.14.513-.902 3.297-.933 3.516 0 0-.019.156.083.216.102.06.222.014.222.014.293-.041 3.394-2.222 3.93-2.598.513.073 1.043.112 1.586.112 5.075 0 9.19-3.193 9.19-7.132C21.19 7.193 17.075 4 12 4z"/>
+                <path fill="#191919"
+                  d="M12 4C6.925 4 2.81 7.193 2.81 11.132c0 2.55 1.716 4.788 4.302 6.046-.14.513-.902 3.297-.933 3.516 0 0-.019.156.083.216.102.06.222.014.222.014.293-.041 3.394-2.222 3.93-2.598.513.073 1.043.112 1.586.112 5.075 0 9.19-3.193 9.19-7.132C21.19 7.193 17.075 4 12 4z" />
               </svg>
               <span id="i18nKakaoLoginBtn">카카오로 시작하기</span>
             </button>
 
             <button type="button" class="social-btn google-btn" id="btnGoogleLogin" data-oauth-provider="google">
               <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#4285F4" d="M21.35 11.1h-9.17v2.73h6.51c-.33 1.81-1.5 3.34-3.2 4.37v3.62h5.18c3.03-2.79 4.78-6.9 4.78-11.78 0-.8-.08-1.57-.22-2.31z"/>
-                <path fill="#34A853" d="M12.18 22c4.32 0 7.95-1.43 10.6-3.88l-5.18-3.62c-1.44.97-3.28 1.55-5.42 1.55-4.17 0-7.7-2.81-8.96-6.59H-2.1v3.73C.54 18.43 5.94 22 12.18 22z" transform="translate(1 0) scale(0.95)"/>
-                <path fill="#FBBC05" d="M3.54 13.78A6.98 6.98 0 0 1 3.17 11.5c0-.79.14-1.56.37-2.28V5.49H-1.5A11.47 11.47 0 0 0-2.75 11.5c0 2.15.49 4.19 1.25 6.01l5.04-3.73z" transform="translate(2.75 0.5) scale(0.9)"/>
-                <path fill="#EA4335" d="M12.18 4.95c2.35 0 4.46.81 6.12 2.4l4.59-4.59C20.12.24 16.5-1.15 12.18-1.15 5.94-1.15.54 2.42-2.1 7.66l5.32 3.73c1.26-3.78 4.79-6.44 8.96-6.44z" transform="translate(1 1.15) scale(0.95)"/>
+                <path fill="#4285F4"
+                  d="M21.35 11.1h-9.17v2.73h6.51c-.33 1.81-1.5 3.34-3.2 4.37v3.62h5.18c3.03-2.79 4.78-6.9 4.78-11.78 0-.8-.08-1.57-.22-2.31z" />
+                <path fill="#34A853"
+                  d="M12.18 22c4.32 0 7.95-1.43 10.6-3.88l-5.18-3.62c-1.44.97-3.28 1.55-5.42 1.55-4.17 0-7.7-2.81-8.96-6.59H-2.1v3.73C.54 18.43 5.94 22 12.18 22z"
+                  transform="translate(1 0) scale(0.95)" />
+                <path fill="#FBBC05"
+                  d="M3.54 13.78A6.98 6.98 0 0 1 3.17 11.5c0-.79.14-1.56.37-2.28V5.49H-1.5A11.47 11.47 0 0 0-2.75 11.5c0 2.15.49 4.19 1.25 6.01l5.04-3.73z"
+                  transform="translate(2.75 0.5) scale(0.9)" />
+                <path fill="#EA4335"
+                  d="M12.18 4.95c2.35 0 4.46.81 6.12 2.4l4.59-4.59C20.12.24 16.5-1.15 12.18-1.15 5.94-1.15.54 2.42-2.1 7.66l5.32 3.73c1.26-3.78 4.79-6.44 8.96-6.44z"
+                  transform="translate(1 1.15) scale(0.95)" />
               </svg>
               <span id="i18nGoogleLoginBtn">Google로 시작하기</span>
             </button>
@@ -165,21 +185,34 @@
     <!-- 상단 바 -->
     <header class="topbar">
       <button class="icon-btn" id="menuBtn" aria-label="메뉴 열기">
-        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
       </button>
       <div class="topbar-right">
         <button type="button" class="role-badge-btn" id="roleBadgeBtn" title="로그인 역할 전환 / 로그아웃">
           🛍️ 이용자
         </button>
         <button class="icon-btn" id="globeBtn" aria-label="언어 설정 (Language)">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M2 12h20" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
         </button>
         <button class="icon-btn" id="bellBtn" aria-label="전통 뉴스 · 소식">
-          <svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          <svg viewBox="0 0 24 24">
+            <path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+            <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+          </svg>
           <span class="dot" aria-hidden="true"></span>
         </button>
         <button class="icon-btn" id="profileBtn" aria-label="내 기록 · 찜한 시장">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg>
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <circle cx="12" cy="10" r="3" />
+            <path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662" />
+          </svg>
         </button>
       </div>
     </header>
@@ -201,11 +234,18 @@
       <div class="search-wrap">
         <div class="search-row">
           <label class="search">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
             <input id="searchInput" type="search" placeholder="전국 1,403개 시장명 또는 지역 검색" autocomplete="off" />
           </label>
           <button class="loc-btn" id="nearbyBtn" type="button" title="내 주변 전통시장 찾기">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+              <circle cx="12" cy="12" r="8" />
+            </svg>
           </button>
         </div>
         <div class="search-panel" id="searchPanel" hidden>
@@ -225,13 +265,19 @@
       <!-- 시장 이벤트 카드 -->
       <button class="event-card" id="eventCard" type="button">
         <span class="event-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <path d="M16 2v4M8 2v4M3 10h18" />
+            <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01" />
+          </svg>
         </span>
         <span class="event-text">
           <strong id="i18nEventTitle">시장 이벤트</strong>
           <small id="i18nEventSub">지금 열리는 전통시장 행사와 축제!</small>
         </span>
-        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m9 18 6-6-6-6" />
+        </svg>
       </button>
 
       <!-- S03 시장 정보 카드 (F1-02, F1-07) -->
@@ -243,27 +289,48 @@
             <small class="sheet-en" id="sheetNameEn"></small>
           </div>
           <span class="chip" id="sheetRegion">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
             <span></span>
           </span>
           <button class="icon-btn like" id="likeBtn" aria-label="찜하기" aria-pressed="false">
-            <svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+            </svg>
           </button>
         </div>
 
         <div class="sheet-body">
           <div class="sheet-info">
             <div class="info-row">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2Z"/></svg>
-              <div><b id="i18nFeat">특징</b><p id="sheetIntro"></p></div>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2Z" />
+              </svg>
+              <div><b id="i18nFeat">특징</b>
+                <p id="sheetIntro"></p>
+              </div>
             </div>
             <div class="info-row" id="sheetStoresRow" hidden>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v8h14v-8"/></svg>
-              <div><b id="i18nRepStores">대표 점포</b><p id="sheetStores"></p></div>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 9l1.5-5h15L21 9" />
+                <path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3" />
+                <path d="M5 12v8h14v-8" />
+              </svg>
+              <div><b id="i18nRepStores">대표 점포</b>
+                <p id="sheetStores"></p>
+              </div>
             </div>
             <div class="info-row">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              <div><b id="i18nAddr">주소</b><p id="sheetAddr"></p></div>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <div><b id="i18nAddr">주소</b>
+                <p id="sheetAddr"></p>
+              </div>
             </div>
           </div>
           <div class="sheet-photo" id="sheetPhoto">
@@ -272,27 +339,47 @@
         </div>
 
         <dl class="sheet-meta">
-          <div><dt id="i18nHours">운영시간</dt><dd id="sheetHours"></dd></div>
-          <div><dt id="i18nClosed">휴무일</dt><dd id="sheetClosed"></dd></div>
-          <div><dt id="i18nFood">대표 먹거리</dt><dd id="sheetFood"></dd></div>
+          <div>
+            <dt id="i18nHours">운영시간</dt>
+            <dd id="sheetHours"></dd>
+          </div>
+          <div>
+            <dt id="i18nClosed">휴무일</dt>
+            <dd id="sheetClosed"></dd>
+          </div>
+          <div>
+            <dt id="i18nFood">대표 먹거리</dt>
+            <dd id="sheetFood"></dd>
+          </div>
         </dl>
 
         <!-- F1-07 시장 카드 → 추천 코스 / 전통 뉴스 바로 이동 -->
         <div class="sheet-subactions">
           <button type="button" class="btn-outline" id="sheetCourseBtn">
-            <svg viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4c3-2 6 2 9 0s5-1 7 0v9c-2-1-4-2-7 0s-6-2-9 0"/></svg>
+            <svg viewBox="0 0 24 24">
+              <path d="M4 22V4" />
+              <path d="M4 4c3-2 6 2 9 0s5-1 7 0v9c-2-1-4-2-7 0s-6-2-9 0" />
+            </svg>
             <span id="i18nCourseBtn">추천 코스 · 인증</span>
           </button>
           <button type="button" class="btn-outline" id="sheetFeedBtn">
-            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="m10 9 5 3-5 3V9z"/></svg>
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <path d="m10 9 5 3-5 3V9z" />
+            </svg>
             <span id="i18nFeedBtn">시장 소식 보기</span>
           </button>
         </div>
 
         <button class="btn-primary" id="routeBtn" type="button">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
           <span id="i18nRouteBtn">길찾기</span>
-          <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          <svg class="ext" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+          </svg>
         </button>
       </section>
     </div>
@@ -322,8 +409,10 @@
           <div class="bts-hero-actions" style="flex-direction:column; gap:8px;">
             <button type="button" class="btn-primary" id="btnMerchantTakeTest">✨ 상인용 BTS 성향 테스트 시작 (9문항)</button>
             <div style="display:flex; gap:8px; width:100%;">
-              <button type="button" class="btn-outline" id="btnMerchantEditProfile" style="flex:1;">📝 내 가게 프로필 · 노출 설정</button>
-              <button type="button" class="btn-outline" id="btnMerchantAddNewStore" style="flex:1;">➕ 신규 상인 추가 등록</button>
+              <button type="button" class="btn-outline" id="btnMerchantEditProfile" style="flex:1;">📝 내 가게 프로필 · 노출
+                설정</button>
+              <button type="button" class="btn-outline" id="btnMerchantAddNewStore" style="flex:1;">➕ 신규 상인 추가
+                등록</button>
             </div>
           </div>
         </section>
@@ -373,7 +462,10 @@
           <div class="stamp-map-box" id="stampMapBox"></div>
           <div class="stamp-action-bar">
             <button type="button" class="btn-primary" id="openCheckinBtn">
-              <svg viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+                <circle cx="12" cy="13" r="3" />
+              </svg>
               <span id="i18nOpenCheckin">전통시장 방문 인증하기 (GPS · 사진)</span>
             </button>
           </div>
@@ -498,15 +590,25 @@
     <!-- 하단 탭 (시안의 3탭 유지: 상인소개 / 홈 / 도장깨기) -->
     <nav class="tabbar" aria-label="하단 탭">
       <button class="tab" data-tab="merchant" type="button">
-        <svg viewBox="0 0 24 24"><path d="M3 9h18l-1.5-5h-15Z"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v9h14v-9"/><path d="M10 21v-5h4v5"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9h18l-1.5-5h-15Z" />
+          <path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3" />
+          <path d="M5 12v9h14v-9" />
+          <path d="M10 21v-5h4v5" />
+        </svg>
         <span id="i18nTabMerchant">상인소개</span>
       </button>
       <button class="tab active" data-tab="home" aria-current="page" type="button">
-        <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z" />
+        </svg>
         <span id="i18nTabHome">홈</span>
       </button>
       <button class="tab" data-tab="stamp" type="button">
-        <svg viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4c3-2 6 2 9 0s5-1 7 0v9c-2-1-4-2-7 0s-6-2-9 0"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path d="M4 22V4" />
+          <path d="M4 4c3-2 6 2 9 0s5-1 7 0v9c-2-1-4-2-7 0s-6-2-9 0" />
+        </svg>
         <span id="i18nTabStamp">도장깨기</span>
       </button>
     </nav>
@@ -545,4 +647,5 @@
   <script src="js/main.js?v=20261127v13"></script>
   <script src="js/bts_matching_ui.js?v=deploy1"></script>
 </body>
+
 </html>
