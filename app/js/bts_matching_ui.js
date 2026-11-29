@@ -229,6 +229,30 @@
       roleCustomerDesc: '市場探索 · BTSマッチング · スタンプ帳',
       roleMerchantTitle: '伝統市場の商人',
       roleMerchantDesc: '店舗登録 · 商人テスト · プロフィール管理',
+      tabAuthLogin: 'ログイン',
+      tabAuthSignup: '新規登録',
+      loginIdLabel: 'ユーザーID',
+      loginIdPlaceholder: 'ユーザーIDを入力してください',
+      loginPwLabel: 'パスワード',
+      loginPwPlaceholder: 'パスワードを入力してください',
+      signupIdLabel: 'ユーザーID (必須)',
+      signupIdPlaceholder: '使用するIDを入力 (半角英数字)',
+      signupPwLabel: 'パスワード (必須)',
+      signupPwPlaceholder: 'パスワードを入力',
+      signupPwConfirmLabel: 'パスワード確認',
+      signupPwConfirmPlaceholder: 'パスワードを再入力',
+      signupNameLabel: 'ニックネーム / 氏名 (必須)',
+      signupNamePlaceholder: 'ニックネームまたは店主の氏名を入力',
+      merchantRegDivider: '🏪 商人認証および店舗登録',
+      socialDivider: 'または簡単ログイン',
+      kakaoLoginBtn: 'Kakaoで始める',
+      googleLoginBtn: 'Googleで始める',
+      noAccountYet: 'アカウントをお持ちでないですか？',
+      gotoSignupBtn: '新規登録はこちら',
+      alreadyHaveAccount: 'すでにアカウントをお持ちですか？',
+      gotoLoginBtn: 'ログインはこちら',
+      submitSignupCustBtn: '✨ 利用者として登録完了',
+      submitSignupMercBtn: '🏪 商人登録および店舗登録',
       custNameLabel: 'ニックネーム',
       custNamePlaceholder: 'ニックネームを入力',
       custLoginHint: '💡 一般利用者としてログインすると商人専用メニューは非表示になり、お客様用BTSテストと市場ガイドを利用できます。',
@@ -304,6 +328,30 @@
       roleCustomerDesc: '探索市场 · BTS匹配 · 集章手账',
       roleMerchantTitle: '传统市场商人',
       roleMerchantDesc: '登记店铺 · 商人测试 · 店铺管理',
+      tabAuthLogin: '登录',
+      tabAuthSignup: '注册',
+      loginIdLabel: '账号 / 用户名',
+      loginIdPlaceholder: '请输入账号',
+      loginPwLabel: '密码',
+      loginPwPlaceholder: '请输入密码',
+      signupIdLabel: '账号 (必填)',
+      signupIdPlaceholder: '请输入账号 (英文/数字)',
+      signupPwLabel: '密码 (必填)',
+      signupPwPlaceholder: '请输入密码',
+      signupPwConfirmLabel: '确认密码',
+      signupPwConfirmPlaceholder: '请再次输入密码',
+      signupNameLabel: '昵称 / 姓名 (必填)',
+      signupNamePlaceholder: '请输入昵称或店主姓名',
+      merchantRegDivider: '🏪 商人认证与店铺登记',
+      socialDivider: '或快捷登录',
+      kakaoLoginBtn: '使用 Kakao 账号登录',
+      googleLoginBtn: '使用 Google 账号登录',
+      noAccountYet: '还没有账号？',
+      gotoSignupBtn: '立即注册',
+      alreadyHaveAccount: '已有账号？',
+      gotoLoginBtn: '立即登录',
+      submitSignupCustBtn: '✨ 完成用户注册',
+      submitSignupMercBtn: '🏪 完成商人注册及店铺登记',
       custNameLabel: '用户昵称',
       custNamePlaceholder: '请输入昵称',
       custLoginHint: '💡 以普通用户登录时将隐藏商人管理菜单，可体验顾客版 BTS 测试与市场导览。',
@@ -372,9 +420,206 @@
       invalidCodeToast: '请输入正确的商人代码 (IEUM-2026)',
       registeredToastFmt: (name) => `🎉 “${name}”登记成功！现在开始进行商人性格测试吧。`,
     },
+    fr: {
+      loginTitle: 'IEUM · Marchés Traditionnels',
+      loginSub: 'Relier les gens et les marchés traditionnels<br/>Veuillez choisir votre rôle pour vous connecter.',
+      roleCustomerTitle: 'Visiteur (Client)',
+      roleCustomerDesc: 'Explorer la carte · Test BTS · Carnet de tampons',
+      roleMerchantTitle: 'Commerçant du marché',
+      roleMerchantDesc: 'Enregistrer un étal · Test commerçant · Gestion',
+      tabAuthLogin: 'Connexion',
+      tabAuthSignup: 'Inscription',
+      loginIdLabel: 'Identifiant',
+      loginIdPlaceholder: 'Entrez votre identifiant',
+      loginPwLabel: 'Mot de passe',
+      loginPwPlaceholder: 'Entrez votre mot de passe',
+      signupIdLabel: 'Identifiant (Requis)',
+      signupIdPlaceholder: 'Choisissez un identifiant (lettres/chiffres)',
+      signupPwLabel: 'Mot de passe (Requis)',
+      signupPwPlaceholder: 'Entrez un mot de passe',
+      signupPwConfirmLabel: 'Confirmer le mot de passe',
+      signupPwConfirmPlaceholder: 'Retapez le mot de passe',
+      signupNameLabel: 'Pseudo / Nom (Requis)',
+      signupNamePlaceholder: 'Entrez votre pseudo ou nom de commerçant',
+      merchantRegDivider: '🏪 Certification commerçant & Info étal',
+      socialDivider: 'Ou connexion rapide',
+      kakaoLoginBtn: 'Continuer avec Kakao',
+      googleLoginBtn: 'Continuer avec Google',
+      noAccountYet: 'Pas encore de compte ?',
+      gotoSignupBtn: 'S’inscrire',
+      alreadyHaveAccount: 'Vous avez déjà un compte ?',
+      gotoLoginBtn: 'Se connecter',
+      submitSignupCustBtn: '✨ Finaliser l’inscription visiteur',
+      submitSignupMercBtn: '🏪 Finaliser l’inscription commerçant',
+      custNameLabel: 'Pseudo du visiteur',
+      custNamePlaceholder: 'Entrez votre pseudo',
+      custLoginHint: '💡 En vous connectant comme visiteur, le menu de gestion commerçant est masqué et vous pouvez profiter du test BTS visiteur et du guide des marchés.',
+      startAsCustomerBtn: '🛍️ Se connecter comme visiteur',
+      mSubExisting: 'Connexion étal existant',
+      mSubRegister: '+ Enregistrer un nouvel étal',
+      selectMyStoreLabel: 'Sélectionner votre étal',
+      regStoreNameLabel: 'Nom de l’étal (Requis, max 20 car.)',
+      regMarketLabel: 'Marché d’appartenance (Requis)',
+      regMenusLabel: 'Spécialités (Requis, max 3 séparées par virgules)',
+      regIntroLabel: 'Présentation courte (Max 40 car.)',
+      regEmojiLabel: 'Icône de l’étal',
+      merchantCodeLabel: 'Code commerçant délivré',
+      autoFillCodeBtn: 'Remplir code démo (IEUM-2026)',
+      mercLoginHint: '💡 En vous connectant comme commerçant, vous pouvez passer le test BTS commerçant (9 questions), enregistrer votre étal et gérer votre visibilité.',
+      startAsMerchantBtn: '🏪 Se connecter comme commerçant',
+      registerAndStartBtn: '🏪 Enregistrer l’étal & Se connecter',
+      roleBadgeCustomerFmt: (name) => `🛍️ Visiteur (${name}) · Changer`,
+      roleBadgeMerchantFmt: (store) => `🏪 Commerçant (${store}) · Changer`,
+      drawerLogoutBtn: '🚪 Déconnexion · Changer de rôle (Visiteur ↔ Commerçant)',
+      merchantDashBadge: '🏪 Espace réservé aux commerçants',
+      merchantDashTitleFmt: (storeName) => `${storeName} · Espace gestion commerçant`,
+      merchantDashDesc: 'Complétez le test de personnalité BTS commerçant (9 questions) pour être automatiquement recommandé aux visiteurs compatibles.',
+      btnMerchantTakeTest: '✨ Passer le test BTS commerçant (9 questions)',
+      btnMerchantRetakeTest: '🔄 Repasser le test BTS commerçant (9 questions)',
+      btnMerchantEditProfile: '📝 Profil de l’étal & Visibilité',
+      btnMerchantAddNewStore: '➕ Enregistrer un nouvel étal',
+      merchantGuideBanner: 'Choisissez votre style de gestion d’étal (9 questions commerçant)',
+      customerGuideBanner: 'Choisissez l’option qui correspond le mieux à votre style (9 questions visiteur)',
+      prevBtn: '← Précédent',
+      closeBtn: 'Fermer ✕',
+      axisBarTitle: 'Analyse des 3 axes de personnalité',
+      matchedMerchantsTitle: '🤝 Top 3 des commerçants recommandés pour vous',
+      perfectMatchBadge: '💖 Accord parfait',
+      matchRateLabel: 'Compatibilité',
+      routeBtn: 'Itinéraire',
+      viewStoreBtn: 'Voir l’étal',
+      retryBtn: 'Recommencer',
+      shareBtn: 'Partager le résultat',
+      emptyMerchantsMsg: 'Aucun commerçant disponible à recommander pour l’instant',
+      gotoMapBtn: 'Voir la carte des marchés',
+      networkErrorMsg: 'Impossible de charger la liste des commerçants recommandés',
+      retryLoadBtn: 'Réessayer',
+      whyMatchedTitle: '💡 Pourquoi ce commerçant vous est-il recommandé ?',
+      bothSameFmt: (trait) => `Tous les deux de style « ${trait} » ✓`,
+      diffStyleFmt: (cTrait, mTrait) => `Visiteur : ${cTrait} · Commerçant : ${mTrait}`,
+      menusLabel: 'Spécialités',
+      storeIntroLabel: 'Mot du commerçant',
+      merchantHomeTitle: '🏪 Mode commerçant · Personnalité & Profil d’étal',
+      selectStoreLabel: 'Sélectionner mon étal',
+      notTestedMsg: '⚠️ Vous n’avez pas encore passé le test de personnalité ! Vous devez le compléter pour être recommandé aux visiteurs.',
+      testedStatusFmt: (typeName, code, date) => `✅ Profil commerçant : ${typeName} (${code}) · Dernier test : ${date}`,
+      startMerchantTestBtn: 'Commencer le test commerçant (9 questions)',
+      retakeMerchantTestBtn: 'Repasser le test',
+      merchantRecommendNotice: '✨ Votre étal sera recommandé en priorité aux visiteurs ayant ce profil !',
+      profileSectionTitle: '📝 Profil de l’étal affiché sur la fiche recommandation',
+      storeNameLabel: 'Nom de l’étal (Requis, max 20 car.)',
+      marketSelectLabel: 'Marché (Requis)',
+      menusInputLabel: 'Spécialités (Requis, max 3 séparées par virgules)',
+      introInputLabel: 'Présentation courte (Optionnel, max 40 car.)',
+      visibilityLabel: 'Activer la visibilité des recommandations (Désactiver en cas de fermeture)',
+      visibilityOn: 'Activé (Visible dans les recommandations)',
+      visibilityOff: 'Désactivé (Masqué des recommandations)',
+      saveProfileBtn: 'Enregistrer le profil & la visibilité',
+      savedToast: 'Profil de l’étal et paramètres de visibilité enregistrés !',
+      invalidCodeToast: 'Code commerçant invalide (Code démo : IEUM-2026)',
+      registeredToastFmt: (name) => `🎉 « ${name} » enregistré ! Passez maintenant le test BTS commerçant.`,
+    },
+    es: {
+      loginTitle: 'IEUM · Mercados Tradicionales',
+      loginSub: 'Conectando personas y mercados tradicionales<br/>Elige tu rol para iniciar sesión.',
+      roleCustomerTitle: 'Visitante (Cliente)',
+      roleCustomerDesc: 'Explorar mapa · Test BTS · Cuaderno de sellos',
+      roleMerchantTitle: 'Comerciante del mercado',
+      roleMerchantDesc: 'Registrar puesto · Test comerciante · Gestión',
+      tabAuthLogin: 'Iniciar sesión',
+      tabAuthSignup: 'Registrarse',
+      loginIdLabel: 'Usuario',
+      loginIdPlaceholder: 'Introduce tu usuario',
+      loginPwLabel: 'Contraseña',
+      loginPwPlaceholder: 'Introduce tu contraseña',
+      signupIdLabel: 'Usuario (Obligatorio)',
+      signupIdPlaceholder: 'Elige un usuario (letras/números)',
+      signupPwLabel: 'Contraseña (Obligatorio)',
+      signupPwPlaceholder: 'Introduce una contraseña',
+      signupPwConfirmLabel: 'Confirmar contraseña',
+      signupPwConfirmPlaceholder: 'Vuelve a introducir la contraseña',
+      signupNameLabel: 'Apodo / Nombre (Obligatorio)',
+      signupNamePlaceholder: 'Introduce tu apodo o nombre del comerciante',
+      merchantRegDivider: '🏪 Certificación de comerciante y puesto',
+      socialDivider: 'O continúa con',
+      kakaoLoginBtn: 'Continuar con Kakao',
+      googleLoginBtn: 'Continuar con Google',
+      noAccountYet: '¿No tienes cuenta?',
+      gotoSignupBtn: 'Regístrate',
+      alreadyHaveAccount: '¿Ya tienes una cuenta?',
+      gotoLoginBtn: 'Inicia sesión',
+      submitSignupCustBtn: '✨ Completar registro de visitante',
+      submitSignupMercBtn: '🏪 Completar registro de comerciante',
+      custNameLabel: 'Apodo del visitante',
+      custNamePlaceholder: 'Introduce tu apodo',
+      custLoginHint: '💡 Al iniciar sesión como visitante, el menú de comerciante se oculta y puedes disfrutar del test BTS y de la guía de mercados.',
+      startAsCustomerBtn: '🛍️ Iniciar sesión como visitante',
+      mSubExisting: 'Iniciar sesión en puesto existente',
+      mSubRegister: '+ Registrar nuevo puesto',
+      selectMyStoreLabel: 'Selecciona tu puesto',
+      regStoreNameLabel: 'Nombre del puesto (Obligatorio, máx 20 car.)',
+      regMarketLabel: 'Mercado (Obligatorio)',
+      regMenusLabel: 'Menús destacados (Obligatorio, máx 3 separados por comas)',
+      regIntroLabel: 'Presentación corta (Máx 40 car.)',
+      regEmojiLabel: 'Icono del puesto',
+      merchantCodeLabel: 'Código de comerciante asignado',
+      autoFillCodeBtn: 'Autocompletar código demo (IEUM-2026)',
+      mercLoginHint: '💡 Al iniciar sesión como comerciante, puedes realizar el test BTS de 9 preguntas, registrar tu puesto y configurar la visibilidad.',
+      startAsMerchantBtn: '🏪 Iniciar sesión como comerciante',
+      registerAndStartBtn: '🏪 Registrar puesto e iniciar sesión',
+      roleBadgeCustomerFmt: (name) => `🛍️ Visitante (${name}) · Cambiar`,
+      roleBadgeMerchantFmt: (store) => `🏪 Comerciante (${store}) · Cambiar`,
+      drawerLogoutBtn: '🚪 Cerrar sesión · Cambiar rol (Visitante ↔ Comerciante)',
+      merchantDashBadge: '🏪 Modo exclusivo para comerciantes',
+      merchantDashTitleFmt: (storeName) => `${storeName} · Panel del comerciante`,
+      merchantDashDesc: 'Completa el test BTS de comerciante (9 preguntas) para que tu puesto se recomiende automáticamente a visitantes compatibles.',
+      btnMerchantTakeTest: '✨ Iniciar test BTS comerciante (9 preguntas)',
+      btnMerchantRetakeTest: '🔄 Repetir test BTS comerciante (9 preguntas)',
+      btnMerchantEditProfile: '📝 Perfil del puesto y visibilidad',
+      btnMerchantAddNewStore: '➕ Registrar otro puesto',
+      merchantGuideBanner: 'Elige tu estilo de gestión del puesto (9 preguntas comerciante)',
+      customerGuideBanner: 'Elige la opción que mejor se adapte a tu estilo (9 preguntas visitante)',
+      prevBtn: '← Anterior',
+      closeBtn: 'Cerrar ✕',
+      axisBarTitle: 'Análisis de los 3 ejes de personalidad',
+      matchedMerchantsTitle: '🤝 Los 3 comerciantes más compatibles contigo',
+      perfectMatchBadge: '💖 Compatibilidad ideal',
+      matchRateLabel: 'Coincidencia',
+      routeBtn: 'Ruta',
+      viewStoreBtn: 'Ver puesto',
+      retryBtn: 'Repetir',
+      shareBtn: 'Compartir resultado',
+      emptyMerchantsMsg: 'Aún no hay comerciantes para recomendar',
+      gotoMapBtn: 'Ver mapa de mercados',
+      networkErrorMsg: 'No se pudo cargar la lista de comerciantes recomendados',
+      retryLoadBtn: 'Reintentar',
+      whyMatchedTitle: '💡 ¿Por qué te recomendamos este comerciante?',
+      bothSameFmt: (trait) => `Ambos de estilo «${trait}» ✓`,
+      diffStyleFmt: (cTrait, mTrait) => `Visitante: ${cTrait} · Comerciante: ${mTrait}`,
+      menusLabel: 'Especialidades',
+      storeIntroLabel: 'Presentación del comerciante',
+      merchantHomeTitle: '🏪 Modo comerciante · Personalidad y perfil',
+      selectStoreLabel: 'Seleccionar mi puesto',
+      notTestedMsg: '⚠️ ¡Aún no has realizado el test de personalidad! Debes completarlo para que tu puesto se recomiende a los visitantes.',
+      testedStatusFmt: (typeName, code, date) => `✅ Tipo comerciante: ${typeName} (${code}) · Realizado: ${date}`,
+      startMerchantTestBtn: 'Iniciar test de comerciante (9 preguntas)',
+      retakeMerchantTestBtn: 'Repetir test',
+      merchantRecommendNotice: '✨ ¡Tu puesto se recomendará prioritariamente a los visitantes con este perfil!',
+      profileSectionTitle: '📝 Perfil del puesto que se mostrará en la recomendación',
+      storeNameLabel: 'Nombre del puesto (Obligatorio, máx 20 car.)',
+      marketSelectLabel: 'Mercado (Obligatorio)',
+      menusInputLabel: 'Menús destacados (Obligatorio, máx 3 separados por comas)',
+      introInputLabel: 'Presentación corta (Opcional, máx 40 car.)',
+      visibilityLabel: 'Activar visibilidad de recomendaciones (Desactivar si está cerrado)',
+      visibilityOn: 'Activado (Visible en recomendaciones)',
+      visibilityOff: 'Desactivado (Oculto en recomendaciones)',
+      saveProfileBtn: 'Guardar perfil y visibilidad',
+      savedToast: '¡Perfil del puesto y configuración de visibilidad guardados!',
+      invalidCodeToast: 'Código de comerciante no válido (Código demo: IEUM-2026)',
+      registeredToastFmt: (name) => `🎉 ¡«${name}» registrado! Ahora realiza el test BTS de comerciante.`,
+    },
   };
-  BTS_UI_I18N.fr = { ...BTS_UI_I18N.en };
-  BTS_UI_I18N.es = { ...BTS_UI_I18N.en };
+  // BTS_UI_I18N fr, es are now fully localized objects above
 
   const getLang = () => document.documentElement.lang || localStorage.getItem('ieum.lang') || 'ko';
   const t = () => BTS_UI_I18N[getLang()] || BTS_UI_I18N.ko;
@@ -584,8 +829,12 @@
   // 새로 등록된 상인 가게를 하단 대표 상인 소개 목록(window.IEUM_MERCHANTS)에도 실시간 동기화
   function syncCustomMerchantsToMainList(stores) {
     if (!window.IEUM_MERCHANTS) return;
+    // 공식 15개 상인 외에 오작동으로 끼어든 임시 custom 카드(1~15) 제거
+    window.IEUM_MERCHANTS = window.IEUM_MERCHANTS.filter(
+      (m) => !/^mer_custom_([1-9]|1[0-5])$/.test(m.id)
+    );
     stores.forEach((st) => {
-      if (st.storeId > 8) {
+      if (st.storeId > 15) {
         const customId = `mer_custom_${st.storeId}`;
         const existing = window.IEUM_MERCHANTS.find((m) => m.id === customId);
         const cardObj = {
@@ -949,7 +1198,7 @@
         showToast(`⚠️ ${t().invalidCodeToast}`);
         return null;
       }
-      const newId = Math.max(8, ...localStoresFallback.map((s) => s.storeId)) + 1;
+      const newId = Math.max(15, ...localStoresFallback.map((s) => s.storeId)) + 1;
       const newStore = {
         storeId: newId,
         storeName,
@@ -1163,6 +1412,55 @@
   }
 
   /* ---------- 11. [4-4 손님] 손님 결과 화면 + 추천 상인 최대 3명 ---------- */
+  function localizeMatchedMerchant(m, lang) {
+    if (lang === 'ko' || !m) return m;
+
+    const rawMarketId = (m.marketId || '').replace('_nambu', '').replace('_susan', '');
+    const merchantKey = `mer_${rawMarketId}`;
+    const tr = window.IEUM_MERCHANTS_I18N?.[merchantKey]?.[lang];
+
+    let marketName = tr?.marketName;
+    if (!marketName) {
+      const marketObj = (window.MARKETS || []).find((x) => x.id === rawMarketId || x.id === m.marketId);
+      if (marketObj && window.IEUM_TRANSLATE_HELPERS?.formatMarketForLang) {
+        marketName = window.IEUM_TRANSLATE_HELPERS.formatMarketForLang(marketObj, lang).label;
+      }
+    }
+
+    let storeName = m.storeName;
+    if (tr) {
+      if (tr.storeName && tr.storeName.trim()) {
+        storeName = tr.storeName;
+      } else if (tr.name && tr.nickname) {
+        storeName = `${tr.nickname} (${tr.name})`;
+      } else if (tr.nickname) {
+        storeName = tr.nickname;
+      } else if (tr.name) {
+        storeName = tr.name;
+      }
+    }
+
+    let intro = tr?.quote || tr?.intro || m.intro;
+    if (intro) {
+      intro = intro.replace(/^[“"「«\s]+|[”"」»\s]+$/g, '');
+    }
+
+    let menus = m.menus;
+    if (tr?.specialty) {
+      menus = tr.specialty.split(/\s*[·・]\s*/).filter(Boolean);
+    } else if (window.IEUM_TRANSLATE_HELPERS?.translateFood && Array.isArray(m.menus)) {
+      menus = m.menus.map((food) => window.IEUM_TRANSLATE_HELPERS.translateFood(food, lang));
+    }
+
+    return {
+      ...m,
+      marketName: marketName || m.marketName,
+      storeName: storeName || m.storeName,
+      intro: intro || m.intro,
+      menus: menus || m.menus,
+    };
+  }
+
   async function openCustomerResultModal(scores, answers = null) {
     const lang = getLang();
     if (!cachedMetaByLang[lang]) {
@@ -1209,6 +1507,8 @@
         networkError = true;
       }
     }
+
+    matchedMerchants = matchedMerchants.map((m) => localizeMatchedMerchant(m, lang));
 
     const axisBarsHTML = renderAxisBarsHTML(scores, axes);
 

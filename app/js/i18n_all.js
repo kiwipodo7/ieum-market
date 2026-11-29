@@ -625,7 +625,76 @@ window.IEUM_MERCHANTS_I18N = {
       "specialty": "6-for-10,000 KRW Scarves · Handkerchiefs · Goods",
       "quote": "\"Don’t spend your money. Just take good energy with you.\"",
       "story": "The owner of 'Hanyangsa' at Namdaemun Market. He went viral on social media for his reverse-psychology banter telling customers not to buy anything, drawing visitors from across Korea and abroad. A warm-hearted merchant who says he simply loves chatting and joking with visitors more than selling goods.",
-      "tags": []
+      "tags": [
+        "#ScarfUncle",
+        "#Hanyangsa",
+        "#NamdaemunMarket",
+        "#WarmHospitality"
+      ]
+    },
+    "ja": {
+      "marketName": "南大門市場",
+      "name": "漢陽社",
+      "nickname": "スカーフのおじさん",
+      "storeName": "",
+      "career": "10年以上の経歴",
+      "specialty": "6枚1万ウォンのスカーフ・ハンカチ・雑貨",
+      "quote": "「お金は使わなくていい。元気だけもらっていきな。」",
+      "story": "南大門市場の雑貨店「漢陽社」の店主。お客さんに「物は買うな」と引き止めるユーモアあふれる逆転のトークでSNSで大反響を呼び、今では全国や海外からも訪れる名物となっています。「物を売るよりお客さんとおしゃべりして冗談を言うのが好き」と語る、温かい人情味あふれる商人です。",
+      "tags": [
+        "#スカーフおじさん",
+        "#漢陽社",
+        "#南大門市場",
+        "#温かい人情"
+      ]
+    },
+    "zh": {
+      "marketName": "南大门市场",
+      "name": "汉阳社",
+      "nickname": "围巾大叔",
+      "storeName": "",
+      "career": "10年以上经验",
+      "specialty": "6条1万韩元围巾·手帕·杂货",
+      "quote": "“不用花钱，带着好心情走就好。”",
+      "story": "南大门市场杂货铺“汉阳社”的老板。他以“反向劝顾客别买东西”的幽默话术在社交平台上走红，如今不仅吸引了全韩国各地的游客，甚至还有海外游客专程前来拜访。正如他自己所说：“比起卖货，我更喜欢和大家聊天开玩笑”，是一位充满温情人情味的传统商人。",
+      "tags": [
+        "#围巾大叔",
+        "#汉阳社",
+        "#南大门市场",
+        "#市井温情"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché de Namdaemun",
+      "name": "Hanyangsa",
+      "nickname": "Tonton Foulard",
+      "storeName": "",
+      "career": "Plus de 10 ans de métier",
+      "specialty": "6 foulards pour 10 000 KRW · Mouchoirs · Bazar",
+      "quote": "« Ne dépensez pas votre argent. Repartez juste avec de bonnes ondes. »",
+      "story": "Propriétaire de la boutique d'articles variés 'Hanyangsa' au marché de Namdaemun. Devenu viral sur les réseaux sociaux grâce à son humour décalé disant aux clients de ne rien acheter, il attire aujourd'hui des visiteurs de toute la Corée et du monde entier. Un commerçant au grand cœur qui dit préférer rire et bavarder avec les gens plutôt que vendre.",
+      "tags": [
+        "#TontonFoulard",
+        "#Hanyangsa",
+        "#MarcheNamdaemun",
+        "#ChaleurHumaine"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado de Namdaemun",
+      "name": "Hanyangsa",
+      "nickname": "El Tío de los Pañuelos",
+      "storeName": "",
+      "career": "Más de 10 años de oficio",
+      "specialty": "6 pañuelos por 10.000 KRW · Pañuelos de mano · Artículos varios",
+      "quote": "«No gastes tu dinero. Llévate solo buena energía.»",
+      "story": "Dueño de la tienda de variedades 'Hanyangsa' en el mercado de Namdaemun. Se hizo viral en redes sociales por su divertido sentido del humor aconsejando a los clientes que no comprasen nada, atrayendo hoy a visitantes de toda Corea y del extranjero. Un comerciante entrañable que confiesa disfrutar más charlando y bromeando con la gente que vendiendo productos.",
+      "tags": [
+        "#TioDeLosPanuelos",
+        "#Hanyangsa",
+        "#MercadoNamdaemun",
+        "#CalidezHumana"
+      ]
     }
   },
   "mer_gwangjang": {
@@ -643,6 +712,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#YukhoeSisters",
         "#TwistedDonut",
         "#100YearHistory"
+      ]
+    },
+    "ja": {
+      "marketName": "広蔵市場",
+      "name": "スニネ・ピンデトック · ユッケチャメチッ · クァベギ",
+      "nickname": "広蔵市場3大名物屋台",
+      "storeName": "スニネ・ピンデトック · ユッケチャメチッ",
+      "career": "100年の伝統市場 · 40年の老舗",
+      "specialty": "緑豆ピンデトック · コギワンジャ · 韓牛ユッケ · もち米クァベギ",
+      "quote": "「香ばしいピンデトックから新鮮なユッケまで、伝統市場の本当の魅力を味わってください。」",
+      "story": "100年以上の歴史を誇る名物グルメ通りと生地・韓服の聖地。緑豆ピンデトックと肉団子で有名な「スニネ・ピンデトック」（08:00~23:30年中無休）、牛肉大根スープと味わう40年伝統の「ユッケチャメチッ」、北2門で行列ができる「もち米クァベギ」が代表的な名店です。",
+      "tags": [
+        "#スニネピンデトック",
+        "#ユッケチャメチッ",
+        "#もち米クァベギ",
+        "#100年の伝統"
+      ]
+    },
+    "zh": {
+      "marketName": "广藏市场",
+      "name": "顺姬家绿豆煎饼 · 肉脍姐妹家 · 糯米麻花",
+      "nickname": "广藏市场三大招牌美食",
+      "storeName": "顺姬家绿豆煎饼 · 肉脍姐妹家",
+      "career": "百年传统市场 · 40年老字号",
+      "specialty": "绿豆煎饼 · 肉丸子 · 韩牛生牛肉 · 糯米麻花",
+      "quote": "“从香酥绿豆煎饼到鲜美生牛肉，品尝传统市场的真正魅力。”",
+      "story": "拥有百年以上历史的美食街与韩服面料名所。汇聚了以香脆绿豆煎饼闻名的“顺姬家绿豆煎饼”（08:00~23:30全年无休）、附赠牛肉萝卜汤且传承40年的“肉脍姐妹家”（生牛肉），以及北2门排队长龙的“广藏市场糯米麻花”等代表性老字号。",
+      "tags": [
+        "#顺姬家绿豆煎饼",
+        "#肉脍姐妹家",
+        "#糯米麻花",
+        "#百年老街"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché de Gwangjang",
+      "name": "Sunhee Bindaetteok · Sœurs Yukhoe · Beignets Torsadés",
+      "nickname": "Le trio incontournable de Gwangjang",
+      "storeName": "Sunhee Bindaetteok · Yukhoe Jamaejip",
+      "career": "Marché centenaire · Étal de 40 ans",
+      "specialty": "Galette de haricots mungo · Boulettes de viande · Tartare de bœuf · Beignet torsadé",
+      "quote": "« De la galette croustillante au tartare de bœuf frais, découvrez l’âme d’un marché coréen. »",
+      "story": "Plus de 100 ans d'histoire réputée pour ses allées gourmandes et ses tissus traditionnels. On y trouve le célèbre Sunhee's Bindaetteok (08h00~23h30 toute l'année), la maison quarantenaire Yukhoe Jamaejip (tartare de bœuf et soupe au radis sur 3 succursales), et l'étal de beignets torsadés à la farine de riz gluant à la porte Nord 2.",
+      "tags": [
+        "#SunheeBindaetteok",
+        "#SoeursYukhoe",
+        "#BeignetsTorsades",
+        "#MarcheCentenaire"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado de Gwangjang",
+      "name": "Bindaetteok de Sunhee · Hermanas Yukhoe · Lazo Frito",
+      "nickname": "Los 3 puestos legendarios de Gwangjang",
+      "storeName": "Sunhee Bindaetteok · Yukhoe Jamaejip",
+      "career": "Mercado centenario · 40 años de tradición",
+      "specialty": "Tortita de judía mungo · Albóndigas de carne · Tartar de ternera · Lazo frito de arroz glutinoso",
+      "quote": "«Desde sabrosas tortitas Bindaetteok hasta tartar fresco Yukhoe, vive el auténtico sabor tradicional.»",
+      "story": "Más de un siglo de historia famoso por sus callejones gastronómicos y tiendas de hanbok. Destaca Sunhee's Bindaetteok (08:00~23:30 abierto todo el año), la legendaria casa Yukhoe Jamaejip de 40 años (tartar de ternera con caldo de rábano) y el concurrido puesto de lazos fritos de arroz glutinoso en la puerta Norte 2.",
+      "tags": [
+        "#BindaetteokSunhee",
+        "#HermanasYukhoe",
+        "#LazosFritos",
+        "#MercadoCentenario"
       ]
     }
   },
@@ -662,6 +795,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#BusanFishCake",
         "#YubuPouch"
       ]
+    },
+    "ja": {
+      "marketName": "富平カントン市場",
+      "name": "イガネ・トッポッキ · クイクイ乾物総販",
+      "nickname": "大根だしのトッポッキ＆夜市場",
+      "storeName": "イガネ・トッポッキ · クイクイ乾物",
+      "career": "韓国初の常設夜市場",
+      "specialty": "大根だし釜トッポッキ · タコ足直火焼き · 油揚げもち巾着",
+      "quote": "「昼よりも夜がもっと楽しい釜山の代表市場！」",
+      "story": "韓国の伝統市場で初めて常設夜市場（毎日19:30~24:00）を開設した名所。「ペク・ジョンウォンの三大天王」で絶賛された水を一切使わず大根の水分だけで煮込む「イガネ・トッポッキ」や、タコ足直火焼きで有名な「クイクイ乾物総販」が代表的です。",
+      "tags": [
+        "#イガネトッポッキ",
+        "#カントン夜市場",
+        "#釜山おでん",
+        "#油揚げ巾着"
+      ]
+    },
+    "zh": {
+      "marketName": "富平罐头市场",
+      "name": "李家辣炒年糕 · 烤烤干货总贩",
+      "nickname": "白钟元三大天王萝卜汁年糕 & 夜市",
+      "storeName": "李家年糕 · 烤烤干货",
+      "career": "韩国首个常设夜市",
+      "specialty": "纯萝卜汁铁锅炒年糕 · 明火烤八爪鱼足 · 豆腐福袋",
+      "quote": "“越夜越精彩的釜山代表性传统市场！”",
+      "story": "韩国首个开设常设夜市（每天19:30~24:00）的传统市场。招牌包括曾获《白钟元的三大天王》推荐、不加一滴水纯靠萝卜原汁熬煮的“李家炒年糕”，以及以现烤大章鱼足和美味海产干货闻名的“烤烤干货总贩”。",
+      "tags": [
+        "#李家辣炒年糕",
+        "#富平夜市",
+        "#釜山鱼糕",
+        "#豆腐福袋"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Bupyeong Kkangtong",
+      "name": "Lee-gane Tteokbokki · Fruits de mer séchés Kkui-Kkui",
+      "nickname": "Tteokbokki au jus de radis & Marché de nuit",
+      "storeName": "Lee-gane Tteokbokki · Kkui-Kkui",
+      "career": "1er marché de nuit permanent de Corée",
+      "specialty": "Tteokbokki mijoté au jus de radis · Tentacules de poulpe grillées · Bourses de tofu",
+      "quote": "« Le marché incontournable de Busan, encore plus vivant la nuit que le jour ! »",
+      "story": "Premier marché traditionnel de Corée à avoir inauguré un marché nocturne permanent (19h30~24h00). Célèbre pour Lee-gane Tteokbokki (mijoté uniquement dans le jus de radis, vu dans l'émission Top 3 Chef King) et Kkui-Kkui (brochettes de poulpe grillées à la flamme).",
+      "tags": [
+        "#LeeGaneTteokbokki",
+        "#MarcheDeNuit",
+        "#BupyeongBusan",
+        "#Gourmandise"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Bupyeong Kkangtong",
+      "name": "Lee-gane Tteokbokki · Pescados Secos Kkui-Kkui",
+      "nickname": "Tteokbokki con caldo de rábano y mercado nocturno",
+      "storeName": "Lee-gane Tteokbokki · Kkui-Kkui",
+      "career": "1.er mercado nocturno permanente de Corea",
+      "specialty": "Tteokbokki cocinado en caldo de rábano · Pulpo a la brasa · Saquitos de tofu",
+      "quote": "«¡El mercado insignia de Busan que resulta aún más emocionante de noche que de día!»",
+      "story": "El primer mercado tradicional de Corea en albergar un mercado nocturno diario (19:30~24:00). Conocido por Lee-gane Tteokbokki (cocinado en jugo puro de rábano, premiado en televisión nacional) y Kkui-Kkui (patas de pulpo recién asadas al fuego).",
+      "tags": [
+        "#LeeGaneTteokbokki",
+        "#MercadoNocturno",
+        "#BupyeongBusan",
+        "#PulpitoAsado"
+      ]
     }
   },
   "mer_sinpo": {
@@ -679,6 +876,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#SandongMandu",
         "#GonggalBread",
         "#IncheonTaste"
+      ]
+    },
+    "ja": {
+      "marketName": "新浦国際市場",
+      "name": "元祖新浦タッカンジョン · 山東餃子 · コンガルパン",
+      "nickname": "仁川100年近代市場のタッカンジョンと名物パン",
+      "storeName": "元祖新浦タッカンジョン · 山東餃子",
+      "career": "40年以上の伝統老舗",
+      "specialty": "元祖新浦タッカンジョン · 中華山東餃子 · 手作りコンガルパン",
+      "quote": "「サクサクのタッカンジョンから甘いコンガルパンまで、仁川の味をご体験ください。」",
+      "story": "100年以上の歴史を誇る仁川初の近代常設市場。大サイズ1つで4人が満腹になるほどボリューム満点の行列店「元祖新浦タッカンジョン」や、40年以上にわたり手包みの中華餃子と空洞の甘いコンガルパンを焼き続ける「山東餃子」が代表的です。",
+      "tags": [
+        "#新浦タッカンジョン",
+        "#山東餃子",
+        "#コンガルパン",
+        "#仁川近代市場"
+      ]
+    },
+    "zh": {
+      "marketName": "新浦国际市场",
+      "name": "元祖新浦甜辣炸鸡 · 山东馒头饺子 · 恐龙蛋空心饼",
+      "nickname": "仁川百年近代市场的炸鸡块与手工空心烧饼",
+      "storeName": "元祖新浦炸鸡块 · 山东饺子",
+      "career": "40年以上传统老字号",
+      "specialty": "元祖新浦炸鸡块 · 中华山东水饺 · 手工恐龙蛋空心饼",
+      "quote": "“从酥脆甜辣的炸鸡块到香甜空心饼，体验仁川的地道风味。”",
+      "story": "拥有百年以上历史的仁川首座近代常设集市。代表店铺包括份量充足、4人吃一大份的大排长龙名店“元祖新浦甜辣炸鸡”，以及40多年来手工现包水饺、现烤空心烧饼（每人限购2个）的“山东饺子”。",
+      "tags": [
+        "#新浦炸鸡块",
+        "#山东水饺",
+        "#恐龙蛋空心饼",
+        "#仁川百年市场"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché international de Sinpo",
+      "name": "Original Sinpo Dakgangjeong · Sandong Mandu",
+      "nickname": "Poulet croustillant et pain creux d’Incheon",
+      "storeName": "Original Sinpo Dakgangjeong · Sandong Mandu",
+      "career": "Plus de 40 ans de tradition",
+      "specialty": "Poulet frit caramélisé Dakgangjeong · Raviolis chinois · Pain creux Gonggalppang",
+      "quote": "« Du poulet croustillant au pain creux sucré, goûtez aux saveurs historiques d’Incheon. »",
+      "story": "Premier marché moderne permanent d'Incheon avec plus de 100 ans d'histoire. Réputé pour l'Original Sinpo Dakgangjeong (portions généreuses pour 4 personnes avec file d'attente) et Sandong Mandu (plus de 40 ans de raviolis chinois artisanaux et pain creux au sucre).",
+      "tags": [
+        "#SinpoDakgangjeong",
+        "#SandongMandu",
+        "#Gonggalppang",
+        "#IncheonGourmand"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Internacional de Sinpo",
+      "name": "Sinpo Dakgangjeong Original · Sandong Mandu",
+      "nickname": "El icónico pollo crujiente y pan hueco de Incheon",
+      "storeName": "Sinpo Dakgangjeong Original · Sandong Mandu",
+      "career": "Más de 40 años de tradición",
+      "specialty": "Pollo frito glaseado Dakgangjeong · Empanadillas chinas · Pan hueco Gonggalppang",
+      "quote": "«Desde el crujiente Dakgangjeong hasta el dulce pan Gonggal, saborea la historia de Incheon.»",
+      "story": "El primer mercado moderno de Incheon con más de un siglo de historia. Célebre por el Original Sinpo Dakgangjeong (enormes raciones para compartir entre 4) y Sandong Mandu (más de 40 años elaborando empanadillas artesanales y panes huecos azucarados).",
+      "tags": [
+        "#SinpoDakgangjeong",
+        "#SandongMandu",
+        "#PanGonggal",
+        "#SaborIncheon"
       ]
     }
   },
@@ -698,6 +959,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#SquidSundae",
         "#KTourismMarket"
       ]
+    },
+    "ja": {
+      "marketName": "束草観光水産市場",
+      "name": "万石タッカンジョン · 束草塩辛通り",
+      "nickname": "40年のタッカンジョンと東海の特産塩辛",
+      "storeName": "万石タッカンジョン · 黄富子塩辛",
+      "career": "40年の伝統 · K-観光マーケット",
+      "specialty": "万石タッカンジョン · カレイのシッケ · イカスンデ",
+      "quote": "「東海の新鮮さと束草自慢の名物グルメをご堪能ください！」",
+      "story": "130軒以上の鮮魚店が並ぶK-観光マーケット選定市場。冷めてもサクサクで柔らかい40年伝統の「万石タッカンジョン」（10:00~20:00）や、名物カレイのシッケなどを試食できる塩辛通り（黄富子塩辛、束草天下など）が有名です。",
+      "tags": [
+        "#万石タッカンジョン",
+        "#束草塩辛",
+        "#イカスンデ",
+        "#K観光マーケット"
+      ]
+    },
+    "zh": {
+      "marketName": "束草观光水产市场",
+      "name": "万石炸鸡块 · 束草海鲜酱特产街",
+      "nickname": "40年传统炸鸡块与东海特色腌海鲜",
+      "storeName": "万石炸鸡块 · 黄富子海鲜酱",
+      "career": "40年传统 · 韩国K-观光市场",
+      "specialty": "万石甜辣炸鸡块 · 鲽鱼食酰 · 鱿鱼米肠",
+      "quote": "“品尝东海的鲜美海味与束草的招牌地道美食！”",
+      "story": "汇集130多家海鲜摊位并入选韩国K-观光市场的代表性市场。以放凉后依然酥脆爽口的40年老字号“万石炸鸡块”，以及提供免费品尝鲽鱼酱菜的海鲜酱特色街（黄富子、束草天下等）而闻名遐迩。",
+      "tags": [
+        "#万石炸鸡块",
+        "#束草腌海鲜",
+        "#鱿鱼米肠",
+        "#东海海味"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché touristique & halieutique de Sokcho",
+      "name": "Manseok Dakgangjeong · Allée des poissons salés de Sokcho",
+      "nickname": "40 ans de poulet croustillant et jeotgal de la mer de l'Est",
+      "storeName": "Manseok Dakgangjeong · Hwangbuja Jeotgal",
+      "career": "40 ans d'histoire · Marché K-Tourisme",
+      "specialty": "Poulet frit Manseok · Sikhae de flet · Sundae d'encornet farci",
+      "quote": "« Profitez de la fraîcheur de la mer de l'Est et des spécialités emblématiques de Sokcho ! »",
+      "story": "Sélectionné comme marché touristique d'excellence avec plus de 130 étals de poissons. Connu pour Manseok Dakgangjeong (délicieusement croustillant même froid) et ses étals de fruits de mer fermentés et salés (Hwangbuja) avec dégustations de sikhae de flet.",
+      "tags": [
+        "#ManseokDakgangjeong",
+        "#JeotgalSokcho",
+        "#SundaeEncornet",
+        "#MerDeLEst"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Turístico y Pesquero de Sokcho",
+      "name": "Manseok Dakgangjeong · Callejón de salazones de Sokcho",
+      "nickname": "40 años de pollo crujiente y mariscos curados del Mar del Este",
+      "storeName": "Manseok Dakgangjeong · Hwangbuja Jeotgal",
+      "career": "40 años de solera · Mercado K-Tourism",
+      "specialty": "Pollo crujiente Manseok · Sikhae de lenguado · Calamar relleno Sundae",
+      "quote": "«¡Disfruta de la frescura del Mar del Este y de las delicias más famosas de Sokcho!»",
+      "story": "Elegido mercado K-Tourism con más de 130 puestos pesqueros. Famoso por Manseok Dakgangjeong (tierno y crujiente incluso en frío) y los reconocidos puestos de salazones y mariscos marinados Jeotgal (Hwangbuja).",
+      "tags": [
+        "#ManseokDakgangjeong",
+        "#JeotgalSokcho",
+        "#CalamarSundae",
+        "#PescadoFresco"
+      ]
     }
   },
   "mer_gangneung": {
@@ -715,6 +1040,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#PotatoPancake",
         "#FishCakeCroquette",
         "#GangneungTaste"
+      ]
+    },
+    "ja": {
+      "marketName": "江陵中央市場",
+      "name": "ベニ・タッカンジョン · ヨンミ家チヂミ",
+      "nickname": "50年のタッカンジョンと江陵トップ10のジャガイモチヂミ",
+      "storeName": "ベニ・タッカンジョン · ヨンミ家チヂミ",
+      "career": "50年の伝統",
+      "specialty": "鶏＆エビタッカンジョン · ジャガイモチヂミ · 蕎麦クレープ",
+      "quote": "「香ばしいおやつから江原道の郷土料理まで、グルメ旅の始まり。」",
+      "story": "地元の暮らしと観光グルメが融合した人気市場。旧金星タッカンジョンから50年続く「ベニ・タッカンジョン」や、江陵トップ10グルメに選ばれた注文後すりおろす100%ジャガイモチヂミや蕎麦巻きを提供するチヂミ横丁（ヨンミ家、珍富家など）が有名です。",
+      "tags": [
+        "#ベニタッカンジョン",
+        "#ジャガイモチヂミ",
+        "#オデンコロッケ",
+        "#江陵グルメ"
+      ]
+    },
+    "zh": {
+      "marketName": "江陵中央市场",
+      "name": "培尼炸鸡块 · 英美家煎饼",
+      "nickname": "50年传统炸鸡与江陵十佳土豆煎饼",
+      "storeName": "培尼炸鸡块 · 英美家煎饼",
+      "career": "50年传统",
+      "specialty": "鸡肉与鲜虾炸鸡块 · 纯土豆煎饼 · 荞麦煎饼卷",
+      "quote": "“从可口特色小吃到江原道乡土风味，开启美食之旅。”",
+      "story": "融合了当地市民烟火气与游客观光美食的必游集市。包含前身为金星炸鸡、传承50年的“培尼炸鸡块”（鸡肉与鲜虾口味），以及现磨纯土豆煎饼和荞麦饼卷飘香的煎饼街（英美家、珍富家）。",
+      "tags": [
+        "#培尼炸鸡块",
+        "#江陵土豆煎饼",
+        "#鱼糕可乐饼",
+        "#江陵风味"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Jungang de Gangneung",
+      "name": "Beni Dakgangjeong · Galettes de Yeongmine",
+      "nickname": "50 ans de poulet croustillant et galette de pomme de terre",
+      "storeName": "Beni Dakgangjeong · Yeongmine Buchim",
+      "career": "50 ans de tradition",
+      "specialty": "Dakgangjeong poulet & crevettes · Galette de pomme de terre · Crêpe de sarrasin",
+      "quote": "« Des snacks croustillants à la cuisine de montagne du Gangwon, votre voyage gourmand commence ici. »",
+      "story": "Lieu emblématique mêlant vie locale et cuisine de rue touristique. On y savoure le Beni Dakgangjeong (50 ans de poulet et crevettes croustillantes) et les galettes de pommes de terre fraîchement râpées dans l'allée des buchim (Yeongmine, Jinbujip).",
+      "tags": [
+        "#BeniDakgangjeong",
+        "#GalettePommeDeTerre",
+        "#CroquettePoisson",
+        "#SaveursGangneung"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Jungang de Gangneung",
+      "name": "Beni Dakgangjeong · Tortitas de Yeongmine",
+      "nickname": "50 años de pollo frito y tortitas de patata de Gangneung",
+      "storeName": "Beni Dakgangjeong · Yeongmine Buchim",
+      "career": "50 años de tradición",
+      "specialty": "Pollo y langostinos caramelizados · Tortitas de patata · Crepes de trigo sarraceno",
+      "quote": "«Desde aperitivos crujientes hasta comida tradicional de Gangwon, empieza aquí tu ruta gastronómica.»",
+      "story": "Combina el ambiente cotidiano con la cocina callejera. Destaca Beni Dakgangjeong (50 años sirviendo pollo y langostinos crujientes) y el callejón de tortitas donde preparan tortitas de patata 100% recién ralladas al momento (Yeongmine, Jinbujip).",
+      "tags": [
+        "#BeniDakgangjeong",
+        "#TortitaDePatata",
+        "#CroquetaDePescado",
+        "#SaborGangneung"
       ]
     }
   },
@@ -734,6 +1123,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#Hallabong",
         "#JejuDongmun"
       ]
+    },
+    "ja": {
+      "marketName": "済州東門市場",
+      "name": "ジナ・オボク・シルウォン オメギトック · ソンチャンスサン",
+      "nickname": "済州の手作りオメギトックと銀太刀魚",
+      "storeName": "ジナ餅屋 · オボク餅屋 · ソンチャン水産",
+      "career": "済州を代表する最大市場",
+      "specialty": "小豆・黒胡麻・ナッツ・みかんのオメギトック · アマダイ · 太刀魚",
+      "quote": "「オメギトックから柑橘類、新鮮な魚介まで、済州の味に出会えます。」",
+      "story": "済州で最も歴史ある最大規模の市場。小豆、黒胡麻、ナッツ、みかん味など全国配送も対応する手作りオメギトックの名店（ジナ、オボク、シルウォン）や、済州産アマダイと銀太刀魚を扱うソンチャン水産が代表的です。",
+      "tags": [
+        "#済州オメギトック",
+        "#ソンチャン水産",
+        "#ハルラボン",
+        "#東門夜市場"
+      ]
+    },
+    "zh": {
+      "marketName": "济州东门传统市场",
+      "name": "真我·五福·蒸糕苑 偶米基年糕 · 成昌水产",
+      "nickname": "济州手工黑米年糕与银白带鱼",
+      "storeName": "真我年糕店 · 五福年糕店 · 成昌水产",
+      "career": "济州代表性核心大集市",
+      "specialty": "红豆·黑芝麻·坚果·柑橘偶米基年糕 · 甘鲷 · 银带鱼",
+      "quote": "“从特色偶米基年糕到鲜甜柑橘与海鲜，领略济州真正风味。”",
+      "story": "济州历史最悠久、规模最大的综合市场。拥有支持全韩配送红豆、黑芝麻、坚果及柑橘风味的手工偶米基年糕名铺（真我、五福、蒸糕苑），以及专营济州甘鲷与鲜捕银带鱼的成昌水产。",
+      "tags": [
+        "#济州年糕",
+        "#成昌水产",
+        "#济州汉拿峰",
+        "#东门夜市"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché traditionnel Dongmun de Jeju",
+      "name": "Gâteaux de riz Omegi Jina/Obok · Poissonnerie Seongchang",
+      "nickname": "Gâteaux de riz artisanaux de Jeju et poissons nobles",
+      "storeName": "Jina Tteokjip · Obok Tteokjip · Seongchang Susan",
+      "career": "Marché emblématique de Jeju",
+      "specialty": "Omegi-tteok aux haricots rouges, sésame noir & mandarine · Poisson-tuile · Sabre argenté",
+      "quote": "« Des gâteaux Omegi aux mandarines et fruits de mer, découvrez la vraie table de Jeju. »",
+      "story": "Le marché incontournable de Jeju pour les produits de l'île. Célèbre pour ses boutiques d'Omegi-tteok artisanal (Jina, Obok, Siruwon aux haricots rouges, sésame et agrumes) et la poissonnerie Seongchang proposant poisson-tuile et sabre argenté de Jeju.",
+      "tags": [
+        "#OmegiTteokJeju",
+        "#PoissonnerieSeongchang",
+        "#MandarineHallabong",
+        "#DongmunJeju"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Tradicional Dongmun de Jeju",
+      "name": "Pasteles de arroz Omegi Jina/Obok · Pescadería Seongchang",
+      "nickname": "Pasteles artesanales Omegi y pez sable plateado de Jeju",
+      "storeName": "Jina Tteokjip · Obok Tteokjip · Seongchang Susan",
+      "career": "Mercado insignia de la isla de Jeju",
+      "specialty": "Omegi-tteok de judía roja, sésamo negro y mandarina · Pez azulejo · Pez sable",
+      "quote": "«Desde pasteles Omegi hasta mandarinas y mariscos, descubre el auténtico sabor de Jeju.»",
+      "story": "El mercado más representativo de la isla de Jeju. Célebre por los obradores de pasteles de arroz Omegi-tteok (Jina, Obok, Siruwon con judías rojas, sésamo y mandarina) y Pescados Seongchang con pez sable fresco y pez azulejo local.",
+      "tags": [
+        "#OmegiTteokJeju",
+        "#PescaderiaSeongchang",
+        "#MandarinaJeju",
+        "#DongmunMercado"
+      ]
     }
   },
   "mer_paldalmun": {
@@ -751,6 +1204,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#SuwonChickenStreet",
         "#CauldronChicken",
         "#Hwaseong"
+      ]
+    },
+    "ja": {
+      "marketName": "水原八達門市場 (南門)",
+      "name": "梅香トンダッ (水原チキン通り)",
+      "nickname": "1971年創業の鉄釜丸揚げチキン",
+      "storeName": "梅香トンダッ",
+      "career": "1971年創業 · 55年の歴史",
+      "specialty": "鉄釜丸揚げチキン · 砂肝揚げ · 市場スンデ",
+      "quote": "「水原の歴史と市場の人情。熱々のチキンとスンデが迎えてくれます。」",
+      "story": "世界遺産・水原華城とともに発展してきた市場。11軒の専門店が立ち並ぶチキン通りに位置する「梅香トンダッ」（1971年創業）は、衣をつけずに昔ながらの伝統的な鉄釜で丸ごと揚げる香ばしい丸鶏揚げで有名です。",
+      "tags": [
+        "#梅香トンダッ1971",
+        "#水原チキン通り",
+        "#鉄釜チキン",
+        "#水原華城"
+      ]
+    },
+    "zh": {
+      "marketName": "水原八达门市场 (南门)",
+      "name": "梅香整鸡 (水原炸鸡街)",
+      "nickname": "始于1971年的传统铁锅整炸全鸡",
+      "storeName": "梅香整鸡",
+      "career": "始于1971年 · 55年风味",
+      "specialty": "传统铁锅整炸全鸡 · 炸鸡胗 · 传统米肠",
+      "quote": "“水原的厚重历史与集市人情，美味炸鸡与米肠在此恭候。”",
+      "story": "伴随世界文化遗产水原华城发展至今的传统集市。紧邻拥有11家店铺的水原炸鸡特色街，其中1971年开业的老字号“梅香整鸡”以不裹厚面糊、直接放入传统大铁锅整只烹炸的焦香原汁脆皮鸡而享誉全韩。",
+      "tags": [
+        "#梅香整鸡1971",
+        "#水原炸鸡街",
+        "#铁锅炸全鸡",
+        "#水原华城"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Paldalmun de Suwon",
+      "name": "Maehyang Tongdak (Rue du poulet frit de Suwon)",
+      "nickname": "Poulet frit entier au chaudron depuis 1971",
+      "storeName": "Maehyang Tongdak",
+      "career": "Fondé en 1971 · 55 ans d'histoire",
+      "specialty": "Poulet entier frit au chaudron de fonte · Gésiers frits · Sundae",
+      "quote": "« L'histoire de Suwon et la chaleur du marché : poulet croustillant et sundae vous attendent. »",
+      "story": "Développé aux abords de la forteresse Hwaseong de Suwon. Situé dans la célèbre allée du poulet frit comptant 11 enseignes, Maehyang Tongdak (ouvert en 1971) est réputé pour frire le poulet entier sans panure épaisse dans un chaudron traditionnel en fonte.",
+      "tags": [
+        "#MaehyangTongdak1971",
+        "#RueDuPouletSuwon",
+        "#PouletAuChaudron",
+        "#HwaseongSuwon"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Paldalmun de Suwon",
+      "name": "Maehyang Tongdak (Calle del pollo frito de Suwon)",
+      "nickname": "Pollo entero frito en caldero desde 1971",
+      "storeName": "Maehyang Tongdak",
+      "career": "Fundado en 1971 · 55 años de solera",
+      "specialty": "Pollo entero frito en caldero de hierro · Mollejas fritas · Sundae tradicional",
+      "quote": "«La historia de Suwon y la calidez del mercado: pollo frito y sundae te esperan.»",
+      "story": "Crecido junto a la fortaleza Suwon Hwaseong. En la emblemática calle de 11 freidurías de pollo, Maehyang Tongdak (abierto en 1971) destaca por freír pollos enteros sin rebozado espeso en grandes calderos de hierro tradicionales.",
+      "tags": [
+        "#MaehyangTongdak1971",
+        "#CalleDelPolloSuwon",
+        "#PolloEnCaldero",
+        "#HwaseongSuwon"
       ]
     }
   },
@@ -770,6 +1287,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#BlackGarlicChicken",
         "#GarlicSpecialties"
       ]
+    },
+    "ja": {
+      "marketName": "丹陽九景市場",
+      "name": "丹陽にんにく餃子 · タンパン製パン所 · 黒にんにくタッカンジョン",
+      "nickname": "丹陽にんにくグルメの三銃士",
+      "storeName": "丹陽にんにく餃子 · タンパン製パン所",
+      "career": "1・6のつく日の五日市",
+      "specialty": "にんにく油餃子 · にんにくパン · 黒にんにくおこげタッカンジョン",
+      "quote": "「特産のにんにくグルメと田舎市場の温かい情緒を満喫してください。」",
+      "story": "丹陽地域最大の市場（毎月1・6日に五日市開催）。自家製にんにくオイルで練り上げた皮が自慢の「丹陽にんにく餃子」や、行列ができるにんにくパン「タンパン製パン所」、香ばしい黒にんにくタッカンジョンが有名です。",
+      "tags": [
+        "#丹陽にんにく餃子",
+        "#タンパン製パン所",
+        "#黒にんにくタッカンジョン",
+        "#にんにく特産"
+      ]
+    },
+    "zh": {
+      "marketName": "丹阳九景市场",
+      "name": "丹阳大蒜水饺 · 丹面包工坊 · 黑蒜锅巴炸鸡",
+      "nickname": "丹阳大蒜特色美食三大名品",
+      "storeName": "丹阳大蒜水饺 · 丹面包工坊",
+      "career": "逢一、六日开集五日集市",
+      "specialty": "特制蒜油水饺 · 烤蒜面包 · 黑蒜锅巴脆皮炸鸡块",
+      "quote": "“品味浓郁可口的大蒜特产，感受乡镇传统集市的温润烟火气。”",
+      "story": "丹阳规模最大的传统市场（每月逢1、6日开集）。拥有采用自制慢熬大蒜香油和面调馅的“丹阳大蒜水饺”、香气四溢大排长队的“丹面包工坊”，以及对面巷子里焦脆微甜的“黑蒜锅巴炸鸡块”。",
+      "tags": [
+        "#丹阳大蒜水饺",
+        "#丹面包工坊",
+        "#黑蒜炸鸡",
+        "#大蒜特色美食"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Gugyeong de Danyang",
+      "name": "Raviolis à l'ail de Danyang · Boulangerie Danppang · Poulet à l'ail noir",
+      "nickname": "Le trio gourmand à l'ail de Danyang",
+      "storeName": "Danyang Garlic Mandu · Danppang Bakery",
+      "career": "Marché périodique des 1 et 6 du mois",
+      "specialty": "Raviolis à l'huile d'ail · Pain à l'ail · Poulet croustillant à l'ail noir et riz grillé",
+      "quote": "« Savourez des créations parfumées à l'ail dans l'ambiance chaleureuse d'un marché local. »",
+      "story": "Le plus grand marché de Danyang (avec foire périodique les 1 et 6). Réputé pour les raviolis Mandu pétris à l'huile d'ail maison, le célèbre pain à l'ail de Danppang Bakery, et le poulet frit caramélisé à l'ail noir et au riz grillé nurungji.",
+      "tags": [
+        "#RaviolisAilDanyang",
+        "#BoulangerieDanppang",
+        "#PouletAilNoir",
+        "#SpecialitesAil"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Gugyeong de Danyang",
+      "name": "Empanadillas de ajo de Danyang · Panadería Danppang · Pollo al ajo negro",
+      "nickname": "El trío gastronómico de ajo de Danyang",
+      "storeName": "Danyang Garlic Mandu · Danppang Bakery",
+      "career": "Mercado tradicional de días 1 y 6",
+      "specialty": "Empanadillas al aceite de ajo · Pan de ajo · Pollo al ajo negro con arroz tostado",
+      "quote": "«Disfruta de sabrosas recetas con ajo y del encanto rústico de un mercado coreano.»",
+      "story": "El mercado más grande de Danyang (con feria los días terminados en 1 y 6). Destaca Danyang Garlic Mandu (empanadillas amasadas con aceite de ajo casero), el famoso pan de ajo de Danppang Bakery y el pollo frito al ajo negro con arroz crujiente.",
+      "tags": [
+        "#ManduDeAjoDanyang",
+        "#PanaderiaDanppang",
+        "#PolloAlAjoNegro",
+        "#AjoDeDanyang"
+      ]
     }
   },
   "mer_onyang": {
@@ -787,6 +1368,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#HyundaiSikdang",
         "#HotSpringMarket",
         "#GreatValue"
+      ]
+    },
+    "ja": {
+      "marketName": "温陽温泉伝統市場",
+      "name": "ホンドゥッケ・カルグクス · 現代食堂 · 名物ジャージャー麺",
+      "nickname": "温泉街の手打ち麺と絶品牛頭クッパ",
+      "storeName": "ホンドゥッケ・カルグクス · 現代食堂",
+      "career": "4・9のつく日の五日市",
+      "specialty": "手打ちカルグクス (6,000ウォン) · カルジェビ · 牛頭クッパ",
+      "quote": "「ゆったりとした温泉旅行と活気ある伝統市場を一度に楽しめます。」",
+      "story": "500mにわたって広がる温泉街の市場（毎月4・9日に五日市開催）。煮干しだしの手打ちカルグクスが破格の6,000ウォンで楽しめる「ホンドゥッケ・カルグクス」や、クッパ通りの名店「現代食堂」（牛頭クッパ、スンデクッパ）が名物です。",
+      "tags": [
+        "#ホンドゥッケカルグクス",
+        "#現代食堂",
+        "#温陽温泉市場",
+        "#最高のコスパ"
+      ]
+    },
+    "zh": {
+      "marketName": "温阳温泉传统市场",
+      "name": "擀面杖手擀刀切面 · 现代食堂 · 名物炸酱面",
+      "nickname": "温泉胜地的超实惠手擀面与牛头肉汤饭",
+      "storeName": "擀面杖手擀面 · 现代食堂",
+      "career": "逢四、九日开集五日集市",
+      "specialty": "手擀刀切面 (6,000韩元) · 面片刀切面 · 滋补牛头汤饭",
+      "quote": "“惬意温泉泡汤之旅与烟火集市体验兼得的宝藏传统市场。”",
+      "story": "全长500米并附带五日集市（逢4、9日开集）的著名温泉市场。以小银鱼浓汤现做手擀刀切面仅需6,000韩元的“擀面杖手擀面”，以及汤饭美食街里的代表老店“现代食堂”（牛头肉汤饭、米肠汤饭）深受喜爱。",
+      "tags": [
+        "#擀面杖手擀面",
+        "#现代食堂",
+        "#温阳温泉市场",
+        "#超高性价比"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché traditionnel d'Onyang Oncheon",
+      "name": "Hongdukkae Kalguksu · Restaurant Hyundai · Myeongmul Jjajang",
+      "nickname": "Nouilles artisanales et soupe de tête de bœuf de la ville thermale",
+      "storeName": "Hongdukkae Kalguksu · Hyundai Sikdang",
+      "career": "Marché périodique des 4 et 9 du mois",
+      "specialty": "Nouilles Kalguksu coupées au couteau (6 000 KRW) · Kaljebi · Soupe Gukbap",
+      "quote": "« Profitez à la fois d'une cure thermale apaisante et de l'énergie d'un grand marché traditionnel. »",
+      "story": "S'étendant sur 500 m avec foire périodique les 4 et 9. Célèbre pour Hongdukkae Kalguksu (nouilles artisanales dans un bouillon d'anchois à 6 000 KRW) et le restaurant Hyundai dans l'allée des soupes (soupe de tête de bœuf et boudin sundae).",
+      "tags": [
+        "#HongdukkaeKalguksu",
+        "#RestaurantHyundai",
+        "#VilleThermale",
+        "#PrixImbattable"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Tradicional de Onyang Oncheon",
+      "name": "Hongdukkae Kalguksu · Restaurante Hyundai · Myeongmul Jjajang",
+      "nickname": "Fideos caseros y sopa de cabeza de ternera de aguas termales",
+      "storeName": "Hongdukkae Kalguksu · Hyundai Sikdang",
+      "career": "Mercado tradicional de días 4 y 9",
+      "specialty": "Fideos artesanales Kalguksu (6.000 KRW) · Kaljebi · Sopa de cabeza de ternera",
+      "quote": "«Combina un relajante viaje a las aguas termales con la animación de un mercado tradicional.»",
+      "story": "Se extiende a lo largo de 500 m con feria los días terminados en 4 y 9. Famoso por Hongdukkae Kalguksu (fideos caseros con caldo de anchoas por solo 6.000 KRW) y el restaurante Hyundai en el callejón de sopas Gukbap.",
+      "tags": [
+        "#HongdukkaeKalguksu",
+        "#RestauranteHyundai",
+        "#AguasTermales",
+        "#ExcelentePrecio"
       ]
     }
   },
@@ -806,6 +1451,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#PohangMulhoe",
         "#EastCoastLargest"
       ]
+    },
+    "ja": {
+      "marketName": "浦項竹島市場",
+      "name": "三兄弟刺身・ズワイガニ食堂 · 竹島魚市場",
+      "nickname": "24時間ズワイガニと浦項名物ムルフェのフルコース",
+      "storeName": "三兄弟刺身店 · 竹島ズワイガニタウン",
+      "career": "2,500店舗 · 刺身店200軒の東海岸最大市場",
+      "specialty": "浦項ムルフェ · ズワイガニコース · 冬の特産クァメギ",
+      "quote": "「海の味に出会う場所。新鮮な刺身、甘酸っぱいムルフェ、冬のクァメギまで。」",
+      "story": "2,500店舗と200軒以上の鮮魚店がひしめく東海岸最大の伝統市場。24時間営業でズワイガニと刺身のフルコースやムルフェが堪能できる「三兄弟刺身店」や、竹島ズワイガニタウンが有名です。",
+      "tags": [
+        "#三兄弟刺身店",
+        "#竹島ズワイガニタウン",
+        "#浦項ムルフェ",
+        "#東海岸最大市場"
+      ]
+    },
+    "zh": {
+      "marketName": "浦项竹岛市场",
+      "name": "三兄弟海鲜生鱼片·雪蟹食堂 · 竹岛鱼市",
+      "nickname": "24小时雪蟹与浦项特产冷汤生鱼片全套宴",
+      "storeName": "三兄弟生鱼片店 · 竹岛雪蟹城",
+      "career": "拥有2,500家摊位·200家海鲜店的东海岸最大市场",
+      "specialty": "浦项特色冷汤生鱼片 · 雪蟹套餐 · 冬季特产秋刀鱼干 (过目鱼)",
+      "quote": "“领略纯粹大海之味，品尝生猛活鱼刺身、爽口冷汤鱼与冬季秋刀鱼干。”",
+      "story": "东海岸规模最大的综合传统市场，拥有2,500多家商铺及200余家鲜活刺身海鲜餐厅。其中24小时营业、提供肥美雪蟹刺身大餐与酸辣冷汤鱼的“三兄弟生鱼片店”，以及竹岛雪蟹城是游客必访之地。",
+      "tags": [
+        "#三兄弟生鱼片店",
+        "#竹岛雪蟹城",
+        "#浦项冷汤鱼",
+        "#东海岸最大集市"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Jukdo de Pohang",
+      "name": "Poissons & Crabes des Trois Frères · Cité du crabe de Jukdo",
+      "nickname": "Crabe des neiges 24h/24 et soupe de poisson cru Mulhoe",
+      "storeName": "Samhyeongje Hoetjip · Jukdo Crab Town",
+      "career": "2 500 étals · 200 restaurants de sashimi",
+      "specialty": "Pohang Mulhoe · Menu dégustation crabe des neiges · Gwamegi d'hiver",
+      "quote": "« Goûtez aux trésors de la mer : poissons frais, Mulhoe acidulé et Gwamegi d'hiver. »",
+      "story": "Le plus grand marché de la côte Est coréenne avec 2 500 étals et 200 restaurants de poissons crus. Célèbre pour le restaurant des Trois Frères (ouvert 24h/24, crabe des neiges, Mulhoe et soupe épicée Maeuntang) et la cité du crabe.",
+      "tags": [
+        "#TroisFreresSashimi",
+        "#CrabeDesNeiges",
+        "#PohangMulhoe",
+        "#PlusGrandMarcheEst"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Jukdo de Pohang",
+      "name": "Marisquería Los Tres Hermanos · Ciudad del Cangrejo Jukdo",
+      "nickname": "Cangrejo de las nieves 24h y menú completo Mulhoe de Pohang",
+      "storeName": "Samhyeongje Hoetjip · Jukdo Crab Town",
+      "career": "2.500 puestos · 200 marisquerías de sashimi",
+      "specialty": "Sopa fría de pescado Mulhoe · Menú de cangrejo de las nieves · Gwamegi de invierno",
+      "quote": "«Saborea el mar: pescado fresco, sopa picante Mulhoe y el tradicional Gwamegi invernal.»",
+      "story": "El mercado más grande de la costa oriental con 2.500 puestos y más de 200 restaurantes de marisco. Famoso por Los Tres Hermanos (abierto 24 horas, con menús de cangrejo de las nieves y sopa Mulhoe).",
+      "tags": [
+        "#MarisqueriaTresHermanos",
+        "#CangrejoDeLasNieves",
+        "#MulhoePohang",
+        "#MayorMercadoEste"
+      ]
     }
   },
   "mer_seomun": {
@@ -823,6 +1532,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#SeomunKaljebi",
         "#FlatDumplings",
         "#SeomunNightMarket"
+      ]
+    },
+    "ja": {
+      "marketName": "大邱西門市場",
+      "name": "ミョンシン手打ちカルグクス (麺通り)",
+      "nickname": "西門市場名物麺通りの絶品カルジェビ",
+      "storeName": "ミョンシン手打ちカルグクス",
+      "career": "10:00~18:30 · 週末夜市場",
+      "specialty": "手打ちカルグクス · カルジェビ (麺＋すいとん) · ペッタンコ餃子",
+      "quote": "「大邱の長い歴史と活気あふれるエネルギーが息づく西門市場！」",
+      "story": "繊維や多彩な屋台グルメ、カルグクス通りや週末夜市場（金〜日）で名高い朝鮮三大市場の一つ。麺通りを代表する「ミョンシン手打ちカルグクス」（10:00~18:30）は、注文後切り分ける素朴で温かいカルジェビが絶品です。",
+      "tags": [
+        "#ミョンシンカルグクス",
+        "#西門カルジェビ",
+        "#ペッタンコ餃子",
+        "#西門夜市場"
+      ]
+    },
+    "zh": {
+      "marketName": "大邱西门市场",
+      "name": "明新纯手工刀切面 (刀切面条街)",
+      "nickname": "西门市场著名面食街特色面片刀切面",
+      "storeName": "明新手工刀切面",
+      "career": "营业时间 10:00~18:30 · 周末夜市",
+      "specialty": "手工刀切面 · 面片刀切面 (双拼) · 大邱扁平烤饺子",
+      "quote": "“感受大邱悠久历史与蓬勃市井活力的西门传统市场！”",
+      "story": "以优质布料纺织品、丰富市井小吃、面条胡同及周末夜市（周五至周日）闻名的朝鲜三大集市之一。面条街老字号“明新纯手工刀切面”（10:00~18:30）以现揉现切的筋道面条与滑嫩面片结合的“面片刀切面”享誉全城。",
+      "tags": [
+        "#明新手工面",
+        "#西门双拼面",
+        "#大邱扁饺子",
+        "#西门夜市"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Seomun de Daegu",
+      "name": "Myeongsin Kalguksu (Allée des nouilles)",
+      "nickname": "Les célèbres nouilles et pâtes Kaljebi de Seomun",
+      "storeName": "Myeongsin Son-Kalguksu",
+      "career": "10h00~18h30 · Marché de nuit le week-end",
+      "specialty": "Nouilles artisanales Kalguksu · Kaljebi (nouilles et flocons de pâte) · Raviolis plats",
+      "quote": "« Le marché Seomun, où s'expriment l'histoire et l'énergie vibrante de Daegu ! »",
+      "story": "Célèbre pour ses textiles, sa gastronomie de rue, son allée de nouilles artisanales et son marché nocturne du week-end. Myeongsin Son-Kalguksu (10h00~18h30) est le stand phare de l'allée, réputé pour son réconfortant Kaljebi.",
+      "tags": [
+        "#MyeongsinKalguksu",
+        "#SeomunKaljebi",
+        "#RaviolisPlats",
+        "#MarcheDeNuitSeomun"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Seomun de Daegu",
+      "name": "Myeongsin Kalguksu (Callejón de los fideos)",
+      "nickname": "Los famosos fideos y masa Kaljebi del mercado Seomun",
+      "storeName": "Myeongsin Son-Kalguksu",
+      "career": "10:00~18:30 · Mercado nocturno de fin de semana",
+      "specialty": "Fideos artesanales Kalguksu · Kaljebi (fideos + masa pellizcada) · Empanadillas planas",
+      "quote": "«¡El mercado Seomun, donde cobran vida la historia y la energía vibrante de Daegu!»",
+      "story": "Famoso por los tejidos, la comida callejera, el callejón de fideos caseros y su animado mercado nocturno (viernes a domingo). Myeongsin Son-Kalguksu (10:00~18:30) es el puesto estandarte del callejón con su reconfortante Kaljebi.",
+      "tags": [
+        "#MyeongsinKalguksu",
+        "#SeomunKaljebi",
+        "#EmpanadillasPlanas",
+        "#MercadoNocturnoSeomun"
       ]
     }
   },
@@ -842,6 +1615,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#JeonjuSundaeAlley",
         "#NightMarket"
       ]
+    },
+    "ja": {
+      "marketName": "全州南部市場",
+      "name": "チョ・ジョムレ南門血スンデ · イェンナル血スンデ",
+      "nickname": "濃厚な全州血スンデとクッパ通り",
+      "storeName": "チョ・ジョムレ南門血スンデ",
+      "career": "1984年創業 · 金・土夜市場",
+      "specialty": "全州血スンデ · スンデクッパ · もやしクッパ",
+      "quote": "「深いコクの血スンデと夜市場の味で、全州の温かい情緒を感じてください。」",
+      "story": "全州韓屋村のすぐ隣に位置し、スンデ通りと金・土曜の夜市場で親しまれる名所。豆腐や野菜、卵を練り込んだ濃厚な具材を詰めた「チョ・ジョムレ南門血スンデ」や、1984年から24時間愛され続ける「イェンナル血スンデ」が代表的です。",
+      "tags": [
+        "#チョジョムレ血スンデ",
+        "#イェンナル血スンデ1984",
+        "#全州スンデ通り",
+        "#全州夜市場"
+      ]
+    },
+    "zh": {
+      "marketName": "全州南部市场",
+      "name": "赵占礼南门血米肠 · 传统老铺血米肠",
+      "nickname": "香浓全州血米肠与汤饭美食胡同",
+      "storeName": "赵占礼南门血米肠",
+      "career": "始于1984年 · 周五周六夜市",
+      "specialty": "全州纯手工血米肠 · 米肠汤饭 · 豆芽汤饭",
+      "quote": "“品尝浓郁可口的传统血米肠与夜市小吃，感受全州的人情温度。”",
+      "story": "紧邻全州韩屋村，拥有聚集多家米肠名店的米肠胡同与周五、周六常设夜市。招牌店铺包括在血肠中包裹豆腐、肉糜、鸡蛋与时蔬而香醇扑鼻的“赵占礼南门血米肠”，以及自1984年起24小时营业的“传统老铺血米肠”。",
+      "tags": [
+        "#赵占礼血米肠",
+        "#传统血米肠1984",
+        "#全州米肠胡同",
+        "#南部夜市"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Nambu de Jeonju",
+      "name": "Jo Jeom-rye Nammun Pisundae · Pisundae Traditionnel",
+      "nickname": "L'allée gourmande du boudin Pisundae et soupes de Jeonju",
+      "storeName": "Jo Jeom-rye Nammun Pisundae",
+      "career": "Depuis 1984 · Marché de nuit ven & sam",
+      "specialty": "Pisundae de Jeonju · Soupe Sundae Gukbap · Soupe de germes de soja",
+      "quote": "« Ressentez l'hospitalité chaleureuse de Jeonju avec un riche boudin Pisundae et le marché de nuit. »",
+      "story": "Voisin du village hanok de Jeonju, avec son allée de 8 maisons de boudin et son marché nocturne du week-end. Célèbre pour Jo Jeom-rye Nammun Pisundae (boudin artisanal garni de tofu, viande, œuf et légumes) et Yetnal Pisundae (ouvert 24h/24 depuis 1984).",
+      "tags": [
+        "#JoJeomRyePisundae",
+        "#PisundaeTraditionnel",
+        "#AlleeDuSundaeJeonju",
+        "#MarcheDeNuit"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Nambu de Jeonju",
+      "name": "Jo Jeom-rye Nammun Pisundae · Morcilla Tradicional",
+      "nickname": "El callejón de morcilla Pisundae y sopas de Jeonju",
+      "storeName": "Jo Jeom-rye Nammun Pisundae",
+      "career": "Desde 1984 · Mercado nocturno vie y sáb",
+      "specialty": "Morcilla tradicional Pisundae · Sopa Sundae Gukbap · Sopa de brotes de soja",
+      "quote": "«Siente la calidez de Jeonju con una reconfortante morcilla Pisundae y puestos nocturnos.»",
+      "story": "Junto a la aldea Hanok de Jeonju, con su célebre callejón de morcillas y mercado nocturno de fin de semana. Destaca Jo Jeom-rye Nammun Pisundae (morcilla artesanal rellena de tofu, carne, huevo y verduras) y Yetnal Pisundae (abierto 24 horas desde 1984).",
+      "tags": [
+        "#JoJeomRyePisundae",
+        "#MorcillaJeonju",
+        "#CallejonDeSundae",
+        "#MercadoNocturno"
+      ]
     }
   },
   "mer_yangdong": {
@@ -860,6 +1697,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#HonamLargestMarket",
         "#GwangjuTaste"
       ]
+    },
+    "ja": {
+      "marketName": "光州良洞市場",
+      "name": "1969良洞トンダッ · 水一トンダッ",
+      "nickname": "湖南最大市場の丸鶏チキンとエイ通り",
+      "storeName": "1969良洞トンダッ · 水一トンダッ",
+      "career": "1969年創業 · 韓国第5万号「善良な価格店」",
+      "specialty": "良洞丸鶏チキン · 発酵エイ (ホンオ) · 各種乾物",
+      "quote": "「南道の気前よい人情と光州自慢の名物チキンをご体験ください。」",
+      "story": "韓国全体のガンギエイ（ホンオ）消費量の90%を扱う湖南地方最大の市場。1969年創業で韓国第5万号の良心価格店に指定された「1969良洞トンダッ」と、並んで愛される名ライバル「水一トンダッ」が代表的です。",
+      "tags": [
+        "#1969良洞トンダッ",
+        "#水一トンダッ",
+        "#湖南最大市場",
+        "#光州グルメ"
+      ]
+    },
+    "zh": {
+      "marketName": "光州良洞市场",
+      "name": "1969良洞整鸡 · 水一整鸡",
+      "nickname": "湖南最大市场的招牌炸整鸡与鳐鱼一条街",
+      "storeName": "1969良洞整鸡 · 水一整鸡",
+      "career": "始于1969年 · 韩国第5万家良心示范店",
+      "specialty": "良洞传统炸鸡 · 发酵鳐鱼 · 各类海味干货",
+      "quote": "“感受南道慷慨好客的人情味与光州自豪的招牌美味！”",
+      "story": "承担全韩90%发酵鳐鱼流通量的湖南地区最大传统集市。这里以自1969年起营业、被韩国评为第5万家公道价格模范店的“1969良洞整鸡”，以及相邻齐名的老对手“水一整鸡”为代表名店。",
+      "tags": [
+        "#1969良洞整鸡",
+        "#水一整鸡",
+        "#湖南最大集市",
+        "#光州名味"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché Yangdong de Gwangju",
+      "name": "1969 Yangdong Tongdak · Suil Tongdak",
+      "nickname": "Le poulet frit emblématique du plus grand marché du Honam",
+      "storeName": "1969 Yangdong Tongdak · Suil Tongdak",
+      "career": "Depuis 1969 · 50 000e 'Boutique à prix juste'",
+      "specialty": "Poulet frit traditionnel de Yangdong · Raie fermentée (Hongeo) · Poissons séchés",
+      "quote": "« Découvrez la générosité chaleureuse du Namdo et les saveurs emblématiques de Gwangju. »",
+      "story": "Le plus grand marché du Honam, traitant 90% de la consommation coréenne de raie fermentée avec une rue de volailles très réputée. Célèbre pour le 1969 Yangdong Tongdak (classé 50 000e établissement coréen à prix solidaire) et son légendaire rival Suil Tongdak.",
+      "tags": [
+        "#1969YangdongTongdak",
+        "#SuilTongdak",
+        "#PlusGrandMarcheHonam",
+        "#GourmandiseGwangju"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado Yangdong de Gwangju",
+      "name": "1969 Yangdong Tongdak · Suil Tongdak",
+      "nickname": "El pollo frito tradicional del mayor mercado de Honam",
+      "storeName": "1969 Yangdong Tongdak · Suil Tongdak",
+      "career": "Desde 1969 · Comercio n.º 50.000 de precio justo",
+      "specialty": "Pollo frito entero Yangdong · Raya fermentada (Hongeo) · Pescado seco",
+      "quote": "«Experimenta la generosa hospitalidad de Namdo y los platos más célebres de Gwangju.»",
+      "story": "El mercado más grande de la región de Honam, responsable del 90% del consumo de raya en Corea y con una vibrante calle de aves. Conocido por el 1969 Yangdong Tongdak (reconocido local de precio ejemplar n.º 50.000) y su famoso competidor Suil Tongdak.",
+      "tags": [
+        "#1969YangdongTongdak",
+        "#SuilTongdak",
+        "#MayorMercadoHonam",
+        "#SaborGwangju"
+      ]
     }
   },
   "mer_yeosu": {
@@ -877,6 +1778,70 @@ window.IEUM_MERCHANTS_I18N = {
         "#YeosuSashimi",
         "#SeaEel",
         "#YeosuFishMarket"
+      ]
+    },
+    "ja": {
+      "marketName": "麗水水産市場",
+      "name": "サンデュル刺身店 (1階活魚＆2階食堂)",
+      "nickname": "麗水名物のヒラメ・真鯛・ハモ刺身",
+      "storeName": "サンデュル刺身店",
+      "career": "麗水を代表する活魚水産市場",
+      "specialty": "活魚・熟成刺身 (ヒラメ・真鯛) · ハモ · 海鮮メウンタン",
+      "quote": "「南の海の豊かな新鮮さに満ちた、麗水の代表的な魚市場に出会えます。」",
+      "story": "1階で活きのいい魚や海鮮を選んでテイクアウトしたり、2階のヤンニョム食堂ですぐにメウンタン（辛い魚のアラ鍋）と一緒に味わえる魚市場。「サンデュル刺身店」は旬のヒラメ、クロソイ、真鯛、ハモの新鮮な刺身で有名です。",
+      "tags": [
+        "#サンデュル刺身店",
+        "#麗水刺身",
+        "#ハモ",
+        "#麗水水産市場"
+      ]
+    },
+    "zh": {
+      "marketName": "丽水水产市场",
+      "name": "山野海鲜刺身店 (1楼活鱼海鲜 & 2楼配料食堂)",
+      "nickname": "丽水名产比目鱼·真鲷·海鳗刺身",
+      "storeName": "山野生鱼片店",
+      "career": "丽水代表性水产活鱼集市",
+      "specialty": "鲜活生鱼片 (比目鱼·真鲷) · 季节海鳗 · 辣鲜鱼汤",
+      "quote": "“领略充满南海纯净鲜活气息的丽水标志性海鲜水产集市。”",
+      "story": "在1楼挑选鲜活游动的海鱼与海鲜直接打包，或带至2楼配料餐厅搭配滚烫鲜辣鱼汤即刻享用的地道水产集市。其中“山野海鲜刺身店”以当季肥美的比目鱼、黑鮋、真鲷及夏季鲜嫩海鳗刺身闻名。",
+      "tags": [
+        "#山野刺身店",
+        "#丽水生鱼片",
+        "#丽水海鳗",
+        "#丽水水产市场"
+      ]
+    },
+    "fr": {
+      "marketName": "Marché aux poissons de Yeosu",
+      "name": "Sandeul Hoetjip (1er étage poissons vivants & 2e dégustation)",
+      "nickname": "Flet, daurade royale et anguille de mer de Yeosu",
+      "storeName": "Sandeul Hoetjip",
+      "career": "Marché aux poissons emblématique de Yeosu",
+      "specialty": "Sashimi frais (flet, daurade) · Anguille de mer · Soupe épicée Maeuntang",
+      "quote": "« Découvrez le marché aux poissons phare de Yeosu gorgé de la fraîcheur de la mer du Sud. »",
+      "story": "Choisissez vos poissons et fruits de mer vivants au 1er étage à emporter ou dégustez-les directement au 2e étage avec une soupe de poisson épicée Maeuntang. Sandeul Hoetjip est réputé pour son flet, son sébaste, sa daurade royale et son anguille de mer de saison.",
+      "tags": [
+        "#SandeulHoetjip",
+        "#SashimiYeosu",
+        "#AnguilleDeMer",
+        "#MarchePoissonsYeosu"
+      ]
+    },
+    "es": {
+      "marketName": "Mercado de Pescado de Yeosu",
+      "name": "Sandeul Hoetjip (Pescado fresco 1.ª planta y comedor 2.ª planta)",
+      "nickname": "Lenguado, dorada y congrio fresco de Yeosu",
+      "storeName": "Sandeul Hoetjip",
+      "career": "Mercado de pescado insignia de Yeosu",
+      "specialty": "Sashimi fresco (lenguado, dorada) · Congrio · Sopa picante Maeuntang",
+      "quote": "«Visita el mercado de pescado emblemático de Yeosu con toda la frescura del mar del Sur.»",
+      "story": "Elige pescado y marisco vivo en la primera planta para llevar o saboréalo en el comedor de la segunda planta junto a una reconfortante sopa picante Maeuntang. Sandeul Hoetjip destaca por su lenguado fresco, dorada y congrio de temporada.",
+      "tags": [
+        "#SandeulHoetjip",
+        "#SashimiYeosu",
+        "#CongrioYeosu",
+        "#MercadoPescadoYeosu"
       ]
     }
   }
@@ -1361,26 +2326,290 @@ window.IEUM_COURSES_I18N = {
 
 /* ---------- 시장 이벤트 다국어 ---------- */
 window.IEUM_EVENTS_I18N = {
-  ev_1: {
-    en: { marketName: 'Bupyeong Kkangtong Market', title: 'Bupyeong Night Market Moonlight Gourmet Week', period: 'Daily · 19:30 ~ 24:00', badge: 'Ongoing', benefit: '10% off at night market stalls with Onnuri Voucher + free stamp tour souvenir' },
-    ja: { marketName: '富平カントン市場', title: '富平カントン夜市 ムーンライト美食週間', period: '常時開催 · 毎日 19:30 ~ 24:00', badge: '開催中', benefit: 'オンヌリ商品券決済で提携屋台10%割引＆スタンプツアー記念品贈呈' },
-    zh: { marketName: '富平罐头市场', title: '富平罐头夜市月光美食周', period: '常设运营 · 每日 19:30 ~ 24:00', badge: '进行中', benefit: '使用温努里商品券支付享合作摊位9折优惠，并赠集章纪念品' },
+  "ev_1": {
+    "en": {
+      "marketName": "Bupyeong Kkangtong Market",
+      "title": "Bupyeong Night Market Moonlight Gourmet Week",
+      "period": "Daily · 19:30 ~ 24:00",
+      "badge": "Ongoing",
+      "benefit": "10% off at night market stalls with Onnuri Voucher + free stamp tour souvenir"
+    },
+    "ja": {
+      "marketName": "富平カントン市場",
+      "title": "富平カントン夜市 ムーンライト美食週間",
+      "period": "常時開催 · 毎日 19:30 ~ 24:00",
+      "badge": "開催中",
+      "benefit": "オンヌリ商品券決済で提携屋台10%割引＆スタンプツアー記念品贈呈"
+    },
+    "zh": {
+      "marketName": "富平罐头市场",
+      "title": "富平罐头夜市月光美食周",
+      "period": "常设运营 · 每日 19:30 ~ 24:00",
+      "badge": "进行中",
+      "benefit": "使用温努里商品券支付享合作摊位9折优惠，并赠集章纪念品"
+    },
+    "fr": {
+      "marketName": "Marché Bupyeong Kkangtong",
+      "title": "Semaine gourmande nocturne au clair de lune",
+      "period": "Tous les jours · 19h30 ~ 24h00",
+      "badge": "En cours",
+      "benefit": "10% de réduction sur les stands partenaires avec bon Onnuri + cadeau souvenir"
+    },
+    "es": {
+      "marketName": "Mercado Bupyeong Kkangtong",
+      "title": "Semana gourmet nocturna bajo la luna",
+      "period": "Diario · 19:30 ~ 24:00",
+      "badge": "En curso",
+      "benefit": "10% de descuento en puestos participantes con cupón Onnuri + obsequio de recuerdo"
+    }
   },
-  ev_2: {
-    en: { marketName: 'Gwangjang Market', title: 'Gwangjang 120th Anniversary Food & Hanbok Festival', period: 'Every Fri & Sat · 11:00 ~ 20:00', badge: 'Popular', benefit: 'Free bonus bites for visitors wearing Hanbok + Multilingual tourist help desk' },
-    ja: { marketName: '広蔵市場', title: '広蔵市場120周年 伝統グルメ＆韓服フェスティバル', period: '毎週金・土 11:00 ~ 20:00', badge: '人気祭り', benefit: '韓服着用でグルメ横丁おまけ贈呈・外国人多言語案内ブース運営' },
-    zh: { marketName: '广藏市场', title: '广藏市场120周年传统美食与韩服庆典', period: '每周五·周六 11:00 ~ 20:00', badge: '人气庆典', benefit: '穿韩服到访享美食胡同赠品 · 设外国游客多语言咨询台' },
+  "ev_2": {
+    "en": {
+      "marketName": "Gwangjang Market",
+      "title": "Gwangjang 120th Anniversary Food & Hanbok Festival",
+      "period": "Every Fri & Sat · 11:00 ~ 20:00",
+      "badge": "Popular",
+      "benefit": "Free bonus bites for visitors wearing Hanbok + Multilingual tourist help desk"
+    },
+    "ja": {
+      "marketName": "広蔵市場",
+      "title": "広蔵市場120周年 伝統グルメ＆韓服フェスティバル",
+      "period": "毎週金・土 11:00 ~ 20:00",
+      "badge": "人気祭り",
+      "benefit": "韓服着用でグルメ横丁おまけ贈呈・外国人多言語案内ブース運営"
+    },
+    "zh": {
+      "marketName": "广藏市场",
+      "title": "广藏市场120周年传统美食与韩服庆典",
+      "period": "每周五·周六 11:00 ~ 20:00",
+      "badge": "人气庆典",
+      "benefit": "穿韩服到访享美食胡同赠品 · 设外国游客多语言咨询台"
+    },
+    "fr": {
+      "marketName": "Marché de Gwangjang",
+      "title": "120e anniversaire : Festival des saveurs & du Hanbok",
+      "period": "Chaque ven & sam · 11h00 ~ 20h00",
+      "badge": "Populaire",
+      "benefit": "Dégustations offertes aux visiteurs en Hanbok + Point d'accueil multilingue"
+    },
+    "es": {
+      "marketName": "Mercado de Gwangjang",
+      "title": "120.º Aniversario: Fiesta del Hanbok y comida tradicional",
+      "period": "Viernes y sábados · 11:00 ~ 20:00",
+      "badge": "Popular",
+      "benefit": "Bocados de regalo para visitantes con Hanbok + Puesto de atención turística multilingüe"
+    }
   },
-  ev_3: {
-    en: { marketName: 'Daegu Seomun Market', title: 'Seomun Night Market Busking & Youth Night Festa', period: 'Fri · Sat · Sun 19:00 ~ 22:30', badge: 'Weekend', benefit: 'Live indie band concerts on main stage + Free eco-bag for stamp visitors' },
-    ja: { marketName: '大邱西門市場', title: '西門夜市バスキング＆青年夜食フェスタ', period: '毎週金・土・日 19:00 ~ 22:30', badge: '週末行事', benefit: '中央ステージでインディーズバンド公演＆スタンプ認証訪問客にエコバッグ贈呈' },
-    zh: { marketName: '大邱西门市场', title: '西门夜市街头演出 & 青年夜宵嘉年华', period: '每周五·六·日 19:00 ~ 22:30', badge: '周末活动', benefit: '中央舞台独立乐队现场演出，集章打卡游客获赠环保袋' },
+  "ev_3": {
+    "en": {
+      "marketName": "Daegu Seomun Market",
+      "title": "Seomun Night Market Busking & Youth Night Festa",
+      "period": "Fri · Sat · Sun 19:00 ~ 22:30",
+      "badge": "Weekend",
+      "benefit": "Live indie band concerts on main stage + Free eco-bag for stamp visitors"
+    },
+    "ja": {
+      "marketName": "大邱西門市場",
+      "title": "西門夜市バスキング＆青年夜食フェスタ",
+      "period": "毎週金・土・日 19:00 ~ 22:30",
+      "badge": "週末行事",
+      "benefit": "中央ステージでインディーズバンド公演＆スタンプ認証訪問客にエコバッグ贈呈"
+    },
+    "zh": {
+      "marketName": "大邱西门市场",
+      "title": "西门夜市街头演出 & 青年夜宵嘉年华",
+      "period": "每周五·六·日 19:00 ~ 22:30",
+      "badge": "周末活动",
+      "benefit": "中央舞台独立乐队现场演出，集章打卡游客获赠环保袋"
+    },
+    "fr": {
+      "marketName": "Marché Seomun de Daegu",
+      "title": "Fête nocturne jeunesse & concerts au marché de Seomun",
+      "period": "Chaque ven, sam, dim · 19h00 ~ 22h30",
+      "badge": "Week-end",
+      "benefit": "Concerts live sur scène + Sac en tissu offert aux visiteurs du carnet de tampons"
+    },
+    "es": {
+      "marketName": "Mercado Seomun de Daegu",
+      "title": "Festival de música indie y comida callejera nocturna de Seomun",
+      "period": "Viernes, sábados y domingos · 19:00 ~ 22:30",
+      "badge": "Fin de semana",
+      "benefit": "Conciertos de bandas indie en vivo + Bolsa ecológica de regalo para visitantes"
+    }
   },
-  ev_4: {
-    en: { marketName: 'Dongmun Traditional Market', title: 'Jeju Fresh Tangerine & Seafood Payback Fair', period: 'Until end of month · 09:00 ~ 21:00', badge: 'Payback', benefit: 'Up to 30% instant voucher payback when spending 30,000 KRW+ on local seafood & tangerines' },
-    ja: { marketName: '東門在来市場', title: '済州みかん＆海産物ペイバック市', period: '今月末まで · 09:00 ~ 21:00', badge: '還元祭', benefit: '国内産海産物・みかん3万ウォン以上購入時、最大30%現場還付' },
-    zh: { marketName: '济州东门传统市场', title: '济州新柑橘 & 海产返现集市', period: '截至本月底 · 09:00 ~ 21:00', badge: '返现福利', benefit: '购买满3万韩元本地海鲜或柑橘，现场最高返还30%商品券' },
+  "ev_4": {
+    "en": {
+      "marketName": "Dongmun Traditional Market",
+      "title": "Jeju Fresh Tangerine & Seafood Payback Fair",
+      "period": "Until end of month · 09:00 ~ 21:00",
+      "badge": "Payback",
+      "benefit": "Up to 30% instant voucher payback when spending 30,000 KRW+ on local seafood & tangerines"
+    },
+    "ja": {
+      "marketName": "東門在来市場",
+      "title": "済州みかん＆海産物ペイバック市",
+      "period": "今月末まで · 09:00 ~ 21:00",
+      "badge": "還元祭",
+      "benefit": "国内産海産物・みかん3万ウォン以上購入時、最大30%現場還付"
+    },
+    "zh": {
+      "marketName": "济州东门传统市场",
+      "title": "济州新柑橘 & 海产返现集市",
+      "period": "截至本月底 · 09:00 ~ 21:00",
+      "badge": "返现福利",
+      "benefit": "购买满3万韩元本地海鲜或柑橘，现场最高返还30%商品券"
+    },
+    "fr": {
+      "marketName": "Marché traditionnel Dongmun de Jeju",
+      "title": "Foire de remboursement mandarines & poissons de Jeju",
+      "period": "Jusqu'à la fin du mois · 09h00 ~ 21h00",
+      "badge": "Remboursement",
+      "benefit": "Jusqu'à 30% de remboursement immédiat pour 30 000 KRW+ d'achats locaux"
+    },
+    "es": {
+      "marketName": "Mercado Tradicional Dongmun de Jeju",
+      "title": "Feria de reintegro en mandarinas y pescado de Jeju",
+      "period": "Hasta fin de mes · 09:00 ~ 21:00",
+      "badge": "Reintegro",
+      "benefit": "Hasta 30% de devolución inmediata por compras superiores a 30.000 KRW"
+    }
+  }
+};
+
+/* ---------- F4. 실시간 전통시장 뉴스 피드 다국어 (6개 언어) ---------- */
+window.IEUM_FEED_I18N = {
+  "post_1": {
+    "en": {
+      "postedAt": "2 hours ago",
+      "caption": "Finally met the viral Scarf Uncle at Namdaemun Market in person! 🤣🧣 His hilarious banter had everyone laughing, and the scarf color he picked was absolutely perfect! #TraditionalMarket #NamdaemunMarket #ScarfUncle #KoreanStreetVibe"
+    },
+    "ja": {
+      "postedAt": "2時間前",
+      "caption": "SNSで超話題の南大門市場「スカーフのおじさん」に実際会ってきました！🤣🧣 ツンデレな口調とおもしろトークに大爆笑。見立ててくれたスカーフの色が完璧すぎて感動！ #伝統市場 #南大門市場 #スカーフおじさん #人情市場"
+    },
+    "zh": {
+      "postedAt": "2小时前",
+      "caption": "终于见到了社交网络上超火的南大门围巾大叔本人！🤣🧣 嘴硬心软的幽默话术让人笑弯了腰，大叔给选的围巾颜色也太搭了吧！ #传统市场 #南大门市场 #围巾大叔 #市井人情"
+    },
+    "fr": {
+      "postedAt": "Il y a 2 heures",
+      "caption": "Rencontre en vrai avec le célèbre « Tonton Foulard » de Namdaemun ! 🤣🧣 Son humour piquant et ses réparties nous ont fait mourir de rire, et la couleur de foulard qu'il a choisie est juste parfaite ! #MarcheTraditionnel #Namdaemun #TontonFoulard #Seoul"
+    },
+    "es": {
+      "postedAt": "Hace 2 horas",
+      "caption": "¡Por fin conocí en persona al famoso «Tío de los Pañuelos» de Namdaemun! 🤣🧣 ¡Su humor y sus bromas nos hicieron reír sin parar, y el pañuelo que me eligió me queda increíble! #MercadoTradicional #MercadoNamdaemun #TioDeLosPanuelos #Seul"
+    }
   },
+  "post_2": {
+    "en": {
+      "postedAt": "5 hours ago",
+      "caption": "Conquering Gwangjang Market’s Top 3 food spots 🌧️🥞 Sizzling mung bean pancakes at Sunhee’s, fresh beef tartare at 40-yr Yukhoe Sisters, and warm twisted donuts at North Gate 2! #TraditionalMarket #GwangjangMarket #Bindaetteok #Yukhoe"
+    },
+    "ja": {
+      "postedAt": "5時間前",
+      "caption": "広蔵市場の3大名物完全制覇 🌧️🥞 スニネ・ピンデトックでサクサクの緑豆チヂミと肉団子、40年伝統のユッケチャメチッ、北2門のもち米クァベギまで完璧なグルメコース！ #伝統市場 #広蔵市場 #ピンデトック #ユッケ"
+    },
+    "zh": {
+      "postedAt": "5小时前",
+      "caption": "打卡广藏市场三大必吃招牌美食 🌧️🥞 顺姬家的香酥绿豆煎饼与肉丸、传承40年的肉脍姐妹家生牛肉，再加上北2门排队大麻花，完美的美味路线！ #传统市场 #广藏市场 #绿豆煎饼 #生牛肉"
+    },
+    "fr": {
+      "postedAt": "Il y a 5 heures",
+      "caption": "Le grand chelem des 3 spécialités du marché de Gwangjang 🌧️🥞 Galette de haricots mungo chez Sunhee, tartare de bœuf chez les Sœurs Yukhoe, et beignet torsadé tout chaud à la porte Nord 2 ! #MarcheTraditionnel #Gwangjang #StreetFood #Coree"
+    },
+    "es": {
+      "postedAt": "Hace 5 horas",
+      "caption": "¡Ruta completa por las 3 joyas culinarias de Gwangjang! 🌧️🥞 Tortitas crujientes Bindaetteok en Sunhee, tartar fresco de ternera Yukhoe y lazo frito calentito en la puerta Norte 2. #MercadoTradicional #Gwangjang #ComidaCallejera #Seul"
+    }
+  },
+  "post_3": {
+    "en": {
+      "postedAt": "Yesterday",
+      "caption": "At Sokcho Tourist & Fishery Market, leaving with both hands full is a must! 🍗🦑 Famous 40-yr Manseok sweet crispy chicken, flounder sikhae tastings at the salted seafood alley, and fresh sashimi! #TraditionalMarket #SokchoMarket #Dakgangjeong"
+    },
+    "ja": {
+      "postedAt": "昨日",
+      "caption": "K-観光マーケット2期・束草観光水産市場に来たら両手いっぱいに買うのがお約束 🍗🦑 40年の名声・万石タッカンジョンに、塩辛通りでカレイのシッケを試食、地下市場の新鮮な活魚刺身まで最高！ #伝統市場 #束草観光水産市場 #タッカンジョン"
+    },
+    "zh": {
+      "postedAt": "昨天",
+      "caption": "来到入选K-观光市场的束草观光水产市场，两手提满战利品才是标配 🍗🦑 40年招牌万石甜辣炸鸡块、海鲜酱特色街免费品尝鲽鱼酱菜，还有地下水产街的生猛活鱼刺身！ #传统市场 #束草观光水产市场 #万石炸鸡块"
+    },
+    "fr": {
+      "postedAt": "Hier",
+      "caption": "Au marché aux poissons de Sokcho, impossible de repartir les mains vides ! 🍗🦑 Célèbre poulet frit caramélisé Manseok, dégustations dans l'allée des fruits de mer salés et sashimi extra frais au sous-sol ! #MarcheTraditionnel #Sokcho #GastronomieCoreenne"
+    },
+    "es": {
+      "postedAt": "Ayer",
+      "caption": "¡Al visitar el mercado pesquero de Sokcho es obligatorio salir cargado de bolsas! 🍗🦑 El legendario pollo frito Manseok de 40 años, degustación de pescados marinados y sashimi fresquísimo. #MercadoTradicional #Sokcho #PolloCrujiente"
+    }
+  },
+  "post_4": {
+    "en": {
+      "postedAt": "2 days ago",
+      "caption": "Busan Bupyeong Kkangtong Market is even better at night 🏮🍢 Radish-broth spicy rice cake at Lee-gane, flame-grilled octopus legs at Kkui-Kkui, and the vibrant night market at 7:30 PM! #TraditionalMarket #BupyeongMarket #BusanNightMarket"
+    },
+    "ja": {
+      "postedAt": "2日前",
+      "caption": "昼よりも夜がもっと楽しい釜山・富平カントン市場 🏮🍢 大根だしで煮込んだ三大天王イガネ・トッポッキに、クイクイ乾物のタコ足直火焼き、夜7時半からの夜市まで満喫！ #伝統市場 #富平カントン市場 #釜山夜市"
+    },
+    "zh": {
+      "postedAt": "2天前",
+      "caption": "比白天更有魅力的釜山富平罐头市场 🏮🍢 纯萝卜汁熬煮的李家辣炒年糕、现烤大章鱼足、加上晚上7点半热火朝天的夜市，氛围感直接拉满！ #传统市场 #富平罐头市场 #釜山夜市"
+    },
+    "fr": {
+      "postedAt": "Il y a 2 jours",
+      "caption": "Encore plus magique la nuit : le marché Bupyeong Kkangtong de Busan 🏮🍢 Tteokbokki cuit dans le jus de radis chez Lee-gane, poulpe grillé à la flamme et ouverture du marché nocturne à 19h30 ! #MarcheTraditionnel #Busan #MarcheDeNuit"
+    },
+    "es": {
+      "postedAt": "Hace 2 días",
+      "caption": "¡Mucho más animado de noche que de día! El mercado Bupyeong Kkangtong de Busan 🏮🍢 Tteokbokki cocinado en caldo de rábano en Lee-gane, pulpo asado al fuego y mercado nocturno a las 19:30. #MercadoTradicional #Busan #MercadoNocturno"
+    }
+  },
+  "post_5": {
+    "en": {
+      "postedAt": "3 days ago",
+      "caption": "A comforting warm bowl of Kaljebi (hand-cut noodles + dough flakes) at Myeongsin Son-Kalguksu in Daegu Seomun Market's noodle alley 🍜🥟 Crispy flat dumplings on the side and night market fun! #TraditionalMarket #SeomunMarket #Kalguksu #Daegu"
+    },
+    "ja": {
+      "postedAt": "3日前",
+      "caption": "大邱・西門市場のカルグクス名物通り「ミョンシン手打ちカルグクス」で手打ち麺とすいとんが合体したカルジェビを一杯 🍜🥟 ペッタンコ餃子を添えて、夜は西門夜市へ！ #伝統市場 #西門市場 #手打ち麺 #大邱グルメ"
+    },
+    "zh": {
+      "postedAt": "3天前",
+      "caption": "在大邱西门市场著名面条街【明新手工刀切面】来上一大碗刀切面与滑嫩面片结合的双拼面 🍜🥟 再配上一份大邱特色扁饺子，周末晚上还有热闹的西门夜市！ #传统市场 #大邱西门市场 #手工刀切面"
+    },
+    "fr": {
+      "postedAt": "Il y a 3 jours",
+      "caption": "Un bol réconfortant de Kaljebi (nouilles artisanales et flocons de pâte) chez Myeongsin au marché Seomun de Daegu 🍜🥟 Accompagné de raviolis plats et visite du marché de nuit en soirée ! #MarcheTraditionnel #SeomunDaegu #NouillesArtisanales"
+    },
+    "es": {
+      "postedAt": "Hace 3 días",
+      "caption": "Un tazón reconfortante de Kaljebi (fideos caseros y masa pellizcada) en Myeongsin en el mercado Seomun de Daegu 🍜🥟 Acompañado de empanadillas planas y ambiente nocturno. #MercadoTradicional #MercadoSeomun #FideosCaseros"
+    }
+  },
+  "post_6": {
+    "en": {
+      "postedAt": "4 days ago",
+      "caption": "Must-visit before heading to Jeju Airport: Dongmun Traditional Market 🍊🐟 Sent home a box of red bean, black sesame & tangerine Omegi rice cakes, and packed fresh Jeju silver hairtail! #TraditionalMarket #DongmunMarket #JejuTrip #OmegiTteok"
+    },
+    "ja": {
+      "postedAt": "4日前",
+      "caption": "済州空港に向かう前の必須コース・東門在来市場 🍊🐟 伝統のオメギ餅屋で小豆・黒胡麻・みかん餅の宅配を頼み、ソンチャン水産で済州の太刀魚と甘鯛もゲット！ #伝統市場 #東門在来市場 #オメギトック #済州旅行"
+    },
+    "zh": {
+      "postedAt": "4天前",
+      "caption": "去济州机场前的必打卡站东门传统市场 🍊🐟 在老字号年糕铺把红豆、黑芝麻、柑橘风味的偶米基年糕快递回家，再去成昌水产选购济州银带鱼和甘鲷！ #传统市场 #东门传统市场 #济州偶米基年糕 #济州之旅"
+    },
+    "fr": {
+      "postedAt": "Il y a 4 jours",
+      "caption": "Étape incontournable avant l'aéroport de Jeju : le marché traditionnel Dongmun 🍊🐟 Envoi de gâteaux de riz Omegi aux haricots rouges et mandarine, et achat de sabre argenté extra frais ! #MarcheTraditionnel #Jeju #OmegiTteok #VoyageCoree"
+    },
+    "es": {
+      "postedAt": "Hace 4 días",
+      "caption": "Parada obligatoria antes de ir al aeropuerto de Jeju: el mercado tradicional Dongmun 🍊🐟 Envío de pasteles de arroz Omegi de judía roja y mandarina, ¡y pez sable fresco de Jeju comprado! #MercadoTradicional #MercadoDongmun #ViajeAJeju"
+    }
+  }
 };
 
 /* ---------- 전국 1,403개 일반 시장 데이터 자동 번역 헬퍼 ---------- */

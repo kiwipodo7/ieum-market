@@ -260,10 +260,10 @@
     if (repLabel) {
       repLabel.textContent =
         lang === 'ko' ? '대표 점포' :
-        lang === 'ja' ? '代表店舗' :
-        lang === 'zh' ? '代表店铺' :
-        lang === 'fr' ? 'Boutiques phares' :
-        lang === 'es' ? 'Tiendas destacadas' : 'Featured Stalls';
+          lang === 'ja' ? '代表店舗' :
+            lang === 'zh' ? '代表店铺' :
+              lang === 'fr' ? 'Boutiques phares' :
+                lang === 'es' ? 'Tiendas destacadas' : 'Featured Stalls';
     }
     const storesText = lang === 'ko' ? m.storesInfo : (m.storesInfoEn || m.storesInfo);
     if (storesRow && storesEl && storesText) {
@@ -540,8 +540,8 @@
 
     searchResults.innerHTML = shown.length
       ? shown.map((m) => {
-          const fmt = formatMarketForLang(m, lang);
-          return `
+        const fmt = formatMarketForLang(m, lang);
+        return `
           <li>
             <button type="button" data-id="${m.id}" role="option">
               <span class="res-main">
@@ -551,7 +551,7 @@
               <small>${fmt.region}</small>
             </button>
           </li>`;
-        }).join('')
+      }).join('')
       : `<li class="empty">${ui().emptySearch}</li>`;
   }
 
@@ -777,7 +777,7 @@
     $('#btsShareBtn').addEventListener('click', async () => {
       const shareText = `[IEUM BTS TEST] ${res.title} — ${fmtMarket.title} (${merchant.nickname})`;
       if (navigator.share) {
-        try { await navigator.share({ title: 'IEUM BTS TEST', text: shareText, url: location.href }); return; } catch {}
+        try { await navigator.share({ title: 'IEUM BTS TEST', text: shareText, url: location.href }); return; } catch { }
       }
       navigator.clipboard?.writeText(shareText);
       toast(lang === 'ko' ? '결과 문구를 복사했어요!' : 'Copied to clipboard!');
@@ -1143,9 +1143,9 @@
     const filtered = records.filter((r) => r.type === activeRecordType);
     $('#recordList').innerHTML = filtered.length
       ? filtered.map((r) => {
-          const itemTitle = lang === 'ko' ? r.name : (r.nameEn || r.name);
-          const mLabel = marketTitleById(r.marketId, r.marketName);
-          return `
+        const itemTitle = lang === 'ko' ? r.name : (r.nameEn || r.name);
+        const mLabel = marketTitleById(r.marketId, r.marketName);
+        return `
           <li>
             <div>
               <b>${itemTitle}</b>
@@ -1153,7 +1153,7 @@
             </div>
             <button type="button" class="del-btn" data-del-record="${r.id}">${ui().delBtn}</button>
           </li>`;
-        }).join('')
+      }).join('')
       : `<li><small>${ui().noRecordYet}</small></li>`;
   }
 
@@ -1482,11 +1482,15 @@
       posts = [...posts].sort((a, b) => b.likes - a.likes);
     }
 
-    // C1-06: 인스타그램 사용자 작성 캡션은 원문을 유지하되, 시장 태그 버튼과 액션 버튼은 선택한 언어로 제공
     $('#feedList').innerHTML = posts.length
       ? posts.map((p) => {
-          const mLabel = marketTitleById(p.marketId, p.marketName);
-          return `
+        const mLabel = marketTitleById(p.marketId, p.marketName);
+        const tr = lang !== 'ko'
+          ? (window.IEUM_FEED_I18N?.[p.id]?.[lang] || window.IEUM_FEED_I18N?.[p.id]?.en)
+          : null;
+        const caption = tr?.caption || p.caption;
+        const postedAt = tr?.postedAt || p.postedAt;
+        return `
           <article class="feed-card">
             <div class="feed-thumb" style="background:${p.gradient}">
               <div class="feed-thumb-top">
@@ -1500,9 +1504,9 @@
               </div>
             </div>
             <div class="feed-body">
-              <p>${p.caption}</p>
+              <p>${caption}</p>
               <div class="feed-foot">
-                <span>${p.postedAt}</span>
+                <span>${postedAt}</span>
                 <div style="display:flex; gap:6px;">
                   <button type="button" class="btn-sm" data-feed-market="${p.marketId}">${ui().viewMarketSm}</button>
                   <a class="btn-sm" href="${p.permalink}" target="_blank" rel="noopener" style="text-decoration:none;">${ui().origPostBtn}</a>
@@ -1511,7 +1515,7 @@
               </div>
             </div>
           </article>`;
-        }).join('')
+      }).join('')
       : `<div class="ev-item" style="text-align:center;">${ui().emptySearch}</div>`;
   }
 
@@ -1560,15 +1564,15 @@
       </div>
       <ul class="record-list">
         ${likedMarkets.length
-          ? likedMarkets.map((m) => {
-              const fmt = formatMarketForLang(m, lang);
-              return `
+        ? likedMarkets.map((m) => {
+          const fmt = formatMarketForLang(m, lang);
+          return `
               <li>
                 <div><b>${fmt.title}</b> <small>${fmt.region}</small></div>
                 <button type="button" class="btn-sm" data-pick-like="${m.id}">${ui().viewOnMapBtn}</button>
               </li>`;
-            }).join('')
-          : `<li><small>${isKo ? '아직 찜한 시장이 없어요.' : 'No favorite markets yet.'}</small></li>`}
+        }).join('')
+        : `<li><small>${isKo ? '아직 찜한 시장이 없어요.' : 'No favorite markets yet.'}</small></li>`}
       </ul>
       <div style="margin-top:12px;">
         <button type="button" class="btn-primary" id="gotoStampFromProfileBtn">${ui().navStamp}</button>
@@ -1742,8 +1746,8 @@
           <h4>${isKo ? '권한 및 개인정보 처리방침 (N-04)' : 'Privacy & Permissions Policy (N-04)'}</h4>
           <p class="merchant-story">
             ${isKo
-              ? '• 위치(GPS) 및 카메라 권한은 내 주변 시장 검색과 도장깨기 방문 인증 시점에만 요청합니다.<br/>• 업로드하신 인증사진의 EXIF 위치 메타데이터는 브라우저 캔버스 리사이징 과정에서 자동 제거됩니다.<br/>• 가계부 및 일기장 기록은 기기(또는 함께 깨기 그룹)에만 안전하게 보관됩니다.'
-              : '• Location (GPS) and camera permissions are requested only when finding nearby markets or verifying visits.<br/>• EXIF location metadata is automatically stripped from uploaded photos.<br/>• Expense logs and diary entries are stored privately on your device.'}
+          ? '• 위치(GPS) 및 카메라 권한은 내 주변 시장 검색과 도장깨기 방문 인증 시점에만 요청합니다.<br/>• 업로드하신 인증사진의 EXIF 위치 메타데이터는 브라우저 캔버스 리사이징 과정에서 자동 제거됩니다.<br/>• 가계부 및 일기장 기록은 기기(또는 함께 깨기 그룹)에만 안전하게 보관됩니다.'
+          : '• Location (GPS) and camera permissions are requested only when finding nearby markets or verifying visits.<br/>• EXIF location metadata is automatically stripped from uploaded photos.<br/>• Expense logs and diary entries are stored privately on your device.'}
           </p>
           <div style="margin-top:10px; display:flex; gap:8px;">
             <button type="button" class="btn-sm" id="resetHiddenFeedBtn">${isKo ? '숨긴 뉴스 피드 복원' : 'Restore Hidden Feed Posts'}</button>
